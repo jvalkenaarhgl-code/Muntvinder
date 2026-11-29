@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T15:52:40+00:00",
+  "generated_at": "2026-11-29T16:54:42+00:00",
   "source_status": "OK",
   "stale": false,
   "errors": [],
@@ -803,56 +803,6 @@
       "alert_candidate": false
     },
     {
-      "id": "mp:m2470400931",
-      "source": "Marktplaats",
-      "title": "Fiat Panda 1.2 2005 Grijs",
-      "description": "Fiat panda te koop hierbij verkoop ik mijn fiat panda. Gegevens: bouwjaar: 2005 kilometerstand: 199.327 Km apk geldig tot: 12 mei 2027 brandstof: benzine versnellingsbak:",
-      "make": "Fiat",
-      "model": "Panda",
-      "year": 2005,
-      "mileage": 122005,
-      "price": 400.0,
-      "price_kind": "FIXED",
-      "fuel": "Benzine",
-      "transmission": "Handgeschakeld",
-      "city": "Nieuwe Pekela",
-      "postcode": "",
-      "url": "https://www.marktplaats.nl/v/auto-s/fiat/m2470400931-fiat-panda-1-2-2005-grijs",
-      "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/fe749685-da91-431f-a4b8-840975839a8d?rule=ecg_mp_eps$_83.jpg",
-      "image_urls": [
-        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/fe749685-da91-431f-a4b8-840975839a8d?rule=ecg_mp_eps$_83.jpg",
-        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/960ba488-0beb-4f56-abe0-ecfaa93df376?rule=ecg_mp_eps$_83.jpg"
-      ],
-      "damage": true,
-      "high_risk": false,
-      "price_unverified": false,
-      "price_warning": "",
-      "damage_note": "Schade/gebrek genoemd; reparatiekosten eerst bepalen",
-      "seller_name": "",
-      "is_bid": false,
-      "comparables": 9,
-      "comparable_asking_prices": [
-        750.0,
-        799.0,
-        799.0,
-        945.0,
-        975.0
-      ],
-      "resale_low": 731.25,
-      "resale_high": 858.0,
-      "profit_low": -93.75,
-      "profit_high": 33.0,
-      "profit_note": "Vraagprijsmediaan 9 vergelijkbare auto's, 75–88% als voorzichtig scenario; geen gerealiseerde verkoopprijzen. Reparatie €250 en overige kosten €175 zijn aannames.",
-      "estimated_repair": 250,
-      "estimated_other_costs": 175,
-      "total_investment": 825.0,
-      "pricing_confidence": "redelijk",
-      "deal_score": 90.66,
-      "deal_label": "Mogelijke marge, onzeker",
-      "rank": 17,
-      "alert_candidate": false
-    },
-    {
       "id": "mp:m2471199271",
       "source": "Marktplaats",
       "title": "Renault Clio 1.2",
@@ -898,6 +848,56 @@
       "total_investment": 1075.0,
       "pricing_confidence": "beperkt",
       "deal_score": 90.5,
+      "deal_label": "Mogelijke marge, onzeker",
+      "rank": 17,
+      "alert_candidate": false
+    },
+    {
+      "id": "mp:m2470400931",
+      "source": "Marktplaats",
+      "title": "Fiat Panda 1.2 2005 Grijs",
+      "description": "Fiat panda te koop hierbij verkoop ik mijn fiat panda. Gegevens: bouwjaar: 2005 kilometerstand: 199.327 Km apk geldig tot: 12 mei 2027 brandstof: benzine versnellingsbak:",
+      "make": "Fiat",
+      "model": "Panda",
+      "year": 2005,
+      "mileage": 122005,
+      "price": 400.0,
+      "price_kind": "FIXED",
+      "fuel": "Benzine",
+      "transmission": "Handgeschakeld",
+      "city": "Nieuwe Pekela",
+      "postcode": "",
+      "url": "https://www.marktplaats.nl/v/auto-s/fiat/m2470400931-fiat-panda-1-2-2005-grijs",
+      "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/fe749685-da91-431f-a4b8-840975839a8d?rule=ecg_mp_eps$_83.jpg",
+      "image_urls": [
+        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/fe749685-da91-431f-a4b8-840975839a8d?rule=ecg_mp_eps$_83.jpg",
+        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/960ba488-0beb-4f56-abe0-ecfaa93df376?rule=ecg_mp_eps$_83.jpg"
+      ],
+      "damage": true,
+      "high_risk": false,
+      "price_unverified": false,
+      "price_warning": "",
+      "damage_note": "Schade/gebrek genoemd; reparatiekosten eerst bepalen",
+      "seller_name": "",
+      "is_bid": false,
+      "comparables": 10,
+      "comparable_asking_prices": [
+        750.0,
+        799.0,
+        799.0,
+        800.0,
+        945.0
+      ],
+      "resale_low": 720.0,
+      "resale_high": 844.8,
+      "profit_low": -105.0,
+      "profit_high": 19.8,
+      "profit_note": "Vraagprijsmediaan 10 vergelijkbare auto's, 75–88% als voorzichtig scenario; geen gerealiseerde verkoopprijzen. Reparatie €250 en overige kosten €175 zijn aannames.",
+      "estimated_repair": 250,
+      "estimated_other_costs": 175,
+      "total_investment": 825.0,
+      "pricing_confidence": "redelijk",
+      "deal_score": 90.4,
       "deal_label": "Mogelijke marge, onzeker",
       "rank": 18,
       "alert_candidate": false
@@ -1667,6 +1667,53 @@
       "alert_candidate": false
     },
     {
+      "id": "mp:m2462688747",
+      "source": "Marktplaats",
+      "title": "Renault CLIO 1.5 DCI COLLECTION-AIRCO!! VASTE PRIJS!!",
+      "description": "Vaste prijs!!!Wij zijn aangesloten bij de nationale autopas!! Renault clio 1.5 Dci collection-airco!! Vaste prijs!! Algemene gegevens carrosserievorm: stationwagon aantal",
+      "make": "Renault",
+      "model": "Clio",
+      "year": 2012,
+      "mileage": 399003,
+      "price": 750.0,
+      "price_kind": "FIXED",
+      "fuel": "Diesel",
+      "transmission": "Handgeschakeld",
+      "city": "Steenwijk",
+      "postcode": "",
+      "url": "https://www.marktplaats.nl/v/auto-s/renault/m2462688747-renault-clio-1-5-dci-collection-airco-vaste-prijs",
+      "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/bf260d8c-97fa-419d-90ca-fb79579e0d3b?rule=ecg_mp_eps$_83.jpg",
+      "image_urls": [
+        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/bf260d8c-97fa-419d-90ca-fb79579e0d3b?rule=ecg_mp_eps$_83.jpg",
+        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/cff28b80-fdd0-451b-bec6-a0a651372c4b?rule=ecg_mp_eps$_83.jpg"
+      ],
+      "damage": false,
+      "high_risk": false,
+      "price_unverified": false,
+      "price_warning": "",
+      "damage_note": "",
+      "seller_name": "",
+      "is_bid": false,
+      "comparables": 2,
+      "comparable_asking_prices": [
+        750.0,
+        999.0
+      ],
+      "resale_low": null,
+      "resale_high": null,
+      "profit_low": null,
+      "profit_high": null,
+      "profit_note": "Geen betrouwbare doorverkoopschatting: te weinig vergelijkbare auto's met bouwjaar en km-stand.",
+      "estimated_repair": 250,
+      "estimated_other_costs": 175,
+      "total_investment": 1175.0,
+      "pricing_confidence": "geen",
+      "deal_score": 42.07,
+      "deal_label": "Niet voldoende vergelijkingsgegevens",
+      "rank": 36,
+      "alert_candidate": false
+    },
+    {
       "id": "mp:m2463342305",
       "source": "Marktplaats",
       "title": "Peugeot 107",
@@ -1709,7 +1756,7 @@
       "pricing_confidence": "geen",
       "deal_score": 42.07,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 36,
+      "rank": 37,
       "alert_candidate": false
     },
     {
@@ -1753,7 +1800,7 @@
       "pricing_confidence": "geen",
       "deal_score": 42.07,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 37,
+      "rank": 38,
       "alert_candidate": false
     },
     {
@@ -1788,50 +1835,6 @@
       "comparable_asking_prices": [
         1244.0
       ],
-      "resale_low": null,
-      "resale_high": null,
-      "profit_low": null,
-      "profit_high": null,
-      "profit_note": "Geen betrouwbare doorverkoopschatting: te weinig vergelijkbare auto's met bouwjaar en km-stand.",
-      "estimated_repair": 250,
-      "estimated_other_costs": 175,
-      "total_investment": 1175.0,
-      "pricing_confidence": "geen",
-      "deal_score": 42.07,
-      "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 38,
-      "alert_candidate": false
-    },
-    {
-      "id": "mp:m2468881036",
-      "source": "Marktplaats",
-      "title": "Volkswagen Polo 1.4 16V 59KW 2006 Zwart",
-      "description": "Deze polo rijdt perfect. Hij start altijd, schakelt soepel en heeft geen rare geluiden. Zuinig, makkelijk te parkeren, goedkoop in onderhoud en betrouwbaar. Ideaal voor i",
-      "make": "Volkswagen",
-      "model": "Polo",
-      "year": 2006,
-      "mileage": null,
-      "price": 750.0,
-      "price_kind": "FIXED",
-      "fuel": "Benzine",
-      "transmission": "Handgeschakeld",
-      "city": "Katwijk",
-      "postcode": "",
-      "url": "https://www.marktplaats.nl/v/auto-s/volkswagen/m2468881036-volkswagen-polo-1-4-16v-59kw-2006-zwart",
-      "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/5f813436-35de-484b-a6c9-2b84e0e38d68?rule=ecg_mp_eps$_83.jpg",
-      "image_urls": [
-        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/5f813436-35de-484b-a6c9-2b84e0e38d68?rule=ecg_mp_eps$_83.jpg",
-        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/c105ad04-4022-4f74-a6c9-b87cf15c4e69?rule=ecg_mp_eps$_83.jpg"
-      ],
-      "damage": false,
-      "high_risk": false,
-      "price_unverified": false,
-      "price_warning": "",
-      "damage_note": "",
-      "seller_name": "",
-      "is_bid": false,
-      "comparables": 0,
-      "comparable_asking_prices": [],
       "resale_low": null,
       "resale_high": null,
       "profit_low": null,
@@ -3351,8 +3354,9 @@
       "damage_note": "",
       "seller_name": "",
       "is_bid": false,
-      "comparables": 1,
+      "comparables": 2,
       "comparable_asking_prices": [
+        1150.0,
         1150.0
       ],
       "resale_low": null,
@@ -4490,52 +4494,6 @@
       "alert_candidate": false
     },
     {
-      "id": "mp:m2471216046",
-      "source": "Marktplaats",
-      "title": "Renault Clio 1.2 TCE Estate 2011 - Airco - Cruise control",
-      "description": "Nette en praktische renault clio estate, ideaal voor zowel dagelijks gebruik als langere ritten. De auto is voorzien van cruise control en airconditioning, wat zorgt voor",
-      "make": "Renault",
-      "model": "Clio",
-      "year": 2011,
-      "mileage": 166898,
-      "price": 2400.0,
-      "price_kind": "FIXED",
-      "fuel": "Benzine",
-      "transmission": "Handgeschakeld",
-      "city": "Dalem",
-      "postcode": "",
-      "url": "https://www.marktplaats.nl/v/auto-s/renault/m2471216046-renault-clio-1-2-tce-estate-2011-airco-cruise-control",
-      "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/cf8cf0f0-bfae-4b07-a0c6-0ec76e5ff76a?rule=ecg_mp_eps$_83.jpg",
-      "image_urls": [
-        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/cf8cf0f0-bfae-4b07-a0c6-0ec76e5ff76a?rule=ecg_mp_eps$_83.jpg",
-        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/7273c4fa-b1d8-4af9-8c61-d1b2598766e8?rule=ecg_mp_eps$_83.jpg"
-      ],
-      "damage": false,
-      "high_risk": false,
-      "price_unverified": false,
-      "price_warning": "",
-      "damage_note": "",
-      "seller_name": "",
-      "is_bid": false,
-      "comparables": 1,
-      "comparable_asking_prices": [
-        1149.0
-      ],
-      "resale_low": null,
-      "resale_high": null,
-      "profit_low": null,
-      "profit_high": null,
-      "profit_note": "Geen betrouwbare doorverkoopschatting: te weinig vergelijkbare auto's met bouwjaar en km-stand.",
-      "estimated_repair": 250,
-      "estimated_other_costs": 175,
-      "total_investment": 2825.0,
-      "pricing_confidence": "geen",
-      "deal_score": 39.71,
-      "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 99,
-      "alert_candidate": false
-    },
-    {
       "id": "mp:m2460207635",
       "source": "Marktplaats",
       "title": "Toyota Aygo 1.0-12V airco 4-deurs *144.000km*",
@@ -4579,7 +4537,7 @@
       "pricing_confidence": "geen",
       "deal_score": 39.65,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 100,
+      "rank": 99,
       "alert_candidate": false
     },
     {
@@ -4623,7 +4581,7 @@
       "pricing_confidence": "geen",
       "deal_score": 39.29,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 101,
+      "rank": 100,
       "alert_candidate": false
     },
     {
@@ -4667,7 +4625,7 @@
       "pricing_confidence": "geen",
       "deal_score": 39.22,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 102,
+      "rank": 101,
       "alert_candidate": false
     },
     {
@@ -4711,7 +4669,7 @@
       "pricing_confidence": "geen",
       "deal_score": 39.22,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 103,
+      "rank": 102,
       "alert_candidate": false
     },
     {
@@ -4755,7 +4713,7 @@
       "pricing_confidence": "geen",
       "deal_score": 38.94,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 104,
+      "rank": 103,
       "alert_candidate": false
     },
     {
@@ -4801,7 +4759,7 @@
       "pricing_confidence": "geen",
       "deal_score": 38.93,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 105,
+      "rank": 104,
       "alert_candidate": false
     },
     {
@@ -4845,7 +4803,7 @@
       "pricing_confidence": "geen",
       "deal_score": 38.86,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 106,
+      "rank": 105,
       "alert_candidate": false
     },
     {
@@ -4889,7 +4847,7 @@
       "pricing_confidence": "geen",
       "deal_score": 38.86,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 107,
+      "rank": 106,
       "alert_candidate": false
     },
     {
@@ -4933,7 +4891,7 @@
       "pricing_confidence": "geen",
       "deal_score": 38.5,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 108,
+      "rank": 107,
       "alert_candidate": false
     },
     {
@@ -4952,10 +4910,10 @@
       "city": "Veen",
       "postcode": "",
       "url": "https://www.marktplaats.nl/v/auto-s/volkswagen/m2471562669-vw-jetta-1-9-tdi-trendline-105-pk-nieuwstaat-apk-dealer-ond",
-      "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/12aeea45-9741-4d95-a96e-6f70d6d60564?rule=ecg_mp_eps$_83.jpg",
+      "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/a1cffbb2-c156-41e3-aaff-034e8ade57ba?rule=ecg_mp_eps$_83.jpg",
       "image_urls": [
-        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/12aeea45-9741-4d95-a96e-6f70d6d60564?rule=ecg_mp_eps$_83.jpg",
-        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/2f762af3-53f7-4440-9477-bb591d747c68?rule=ecg_mp_eps$_83.jpg"
+        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/a1cffbb2-c156-41e3-aaff-034e8ade57ba?rule=ecg_mp_eps$_83.jpg",
+        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/9fd8e094-a3e7-4c9a-af71-1f8f26c9e0fc?rule=ecg_mp_eps$_83.jpg"
       ],
       "damage": false,
       "high_risk": false,
@@ -4977,7 +4935,7 @@
       "pricing_confidence": "geen",
       "deal_score": 38.5,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 109,
+      "rank": 108,
       "alert_candidate": false
     },
     {
@@ -5021,7 +4979,7 @@
       "pricing_confidence": "geen",
       "deal_score": 38.14,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 110,
+      "rank": 109,
       "alert_candidate": false
     },
     {
@@ -5065,7 +5023,7 @@
       "pricing_confidence": "geen",
       "deal_score": 37.94,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 111,
+      "rank": 110,
       "alert_candidate": false
     },
     {
@@ -5109,7 +5067,7 @@
       "pricing_confidence": "geen",
       "deal_score": 37.94,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 112,
+      "rank": 111,
       "alert_candidate": false
     },
     {
@@ -5153,7 +5111,7 @@
       "pricing_confidence": "geen",
       "deal_score": 37.87,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 113,
+      "rank": 112,
       "alert_candidate": false
     },
     {
@@ -5197,7 +5155,7 @@
       "pricing_confidence": "geen",
       "deal_score": 37.79,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 114,
+      "rank": 113,
       "alert_candidate": false
     },
     {
@@ -5241,7 +5199,7 @@
       "pricing_confidence": "geen",
       "deal_score": 37.79,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 115,
+      "rank": 114,
       "alert_candidate": false
     },
     {
@@ -5285,7 +5243,7 @@
       "pricing_confidence": "geen",
       "deal_score": 37.57,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 116,
+      "rank": 115,
       "alert_candidate": false
     },
     {
@@ -5329,7 +5287,7 @@
       "pricing_confidence": "geen",
       "deal_score": 37.51,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 117,
+      "rank": 116,
       "alert_candidate": false
     },
     {
@@ -5373,7 +5331,7 @@
       "pricing_confidence": "geen",
       "deal_score": 37.51,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 118,
+      "rank": 117,
       "alert_candidate": false
     },
     {
@@ -5419,51 +5377,7 @@
       "pricing_confidence": "geen",
       "deal_score": 37.44,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 119,
-      "alert_candidate": false
-    },
-    {
-      "id": "mp:m2471212672",
-      "source": "Marktplaats",
-      "title": "Suzuki Alto 1.0 2010 Wit - APK 01-2028 - Lage KM - Airco",
-      "description": "Nette en goed onderhouden suzuki alto met een lage kilometerstand. De auto is altijd netjes onderhouden en beschikt over een nieuwe apk. Een leuke, betrouwbare en zuinige",
-      "make": "Suzuki",
-      "model": "Alto",
-      "year": 2010,
-      "mileage": 47663,
-      "price": 3995.0,
-      "price_kind": "FIXED",
-      "fuel": "Benzine",
-      "transmission": "Handgeschakeld",
-      "city": "Dalem",
-      "postcode": "",
-      "url": "https://www.marktplaats.nl/v/auto-s/suzuki/m2471212672-suzuki-alto-1-0-2010-wit-apk-01-2028-lage-km-airco",
-      "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/7138cded-75ae-42cf-96a0-086ce04671c9?rule=ecg_mp_eps$_83.jpg",
-      "image_urls": [
-        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/7138cded-75ae-42cf-96a0-086ce04671c9?rule=ecg_mp_eps$_83.jpg",
-        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/83dd1a30-529b-4c70-b04f-1e86dba3a350?rule=ecg_mp_eps$_83.jpg"
-      ],
-      "damage": false,
-      "high_risk": false,
-      "price_unverified": false,
-      "price_warning": "",
-      "damage_note": "",
-      "seller_name": "",
-      "is_bid": false,
-      "comparables": 0,
-      "comparable_asking_prices": [],
-      "resale_low": null,
-      "resale_high": null,
-      "profit_low": null,
-      "profit_high": null,
-      "profit_note": "Geen betrouwbare doorverkoopschatting: te weinig vergelijkbare auto's met bouwjaar en km-stand.",
-      "estimated_repair": 250,
-      "estimated_other_costs": 175,
-      "total_investment": 4420.0,
-      "pricing_confidence": "geen",
-      "deal_score": 37.44,
-      "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 120,
+      "rank": 118,
       "alert_candidate": false
     },
     {
@@ -5507,7 +5421,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.93,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 121,
+      "rank": 119,
       "alert_candidate": false
     },
     {
@@ -5551,7 +5465,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.86,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 122,
+      "rank": 120,
       "alert_candidate": false
     },
     {
@@ -5595,7 +5509,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.79,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 123,
+      "rank": 121,
       "alert_candidate": false
     },
     {
@@ -5639,7 +5553,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.71,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 124,
+      "rank": 122,
       "alert_candidate": false
     },
     {
@@ -5683,7 +5597,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.65,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 125,
+      "rank": 123,
       "alert_candidate": false
     },
     {
@@ -5727,7 +5641,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.64,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 126,
+      "rank": 124,
       "alert_candidate": false
     },
     {
@@ -5771,7 +5685,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.64,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 127,
+      "rank": 125,
       "alert_candidate": false
     },
     {
@@ -5815,7 +5729,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.64,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 128,
+      "rank": 126,
       "alert_candidate": false
     },
     {
@@ -5859,7 +5773,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.64,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 129,
+      "rank": 127,
       "alert_candidate": false
     },
     {
@@ -5903,7 +5817,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.57,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 130,
+      "rank": 128,
       "alert_candidate": false
     },
     {
@@ -5947,7 +5861,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.57,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 131,
+      "rank": 129,
       "alert_candidate": false
     },
     {
@@ -5991,7 +5905,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.57,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 132,
+      "rank": 130,
       "alert_candidate": false
     },
     {
@@ -6035,7 +5949,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.53,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 133,
+      "rank": 131,
       "alert_candidate": false
     },
     {
@@ -6079,7 +5993,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.43,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 134,
+      "rank": 132,
       "alert_candidate": false
     },
     {
@@ -6123,7 +6037,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.43,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 135,
+      "rank": 133,
       "alert_candidate": false
     },
     {
@@ -6167,7 +6081,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.43,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 136,
+      "rank": 134,
       "alert_candidate": false
     },
     {
@@ -6211,7 +6125,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.36,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 137,
+      "rank": 135,
       "alert_candidate": false
     },
     {
@@ -6257,7 +6171,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.36,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 138,
+      "rank": 136,
       "alert_candidate": false
     },
     {
@@ -6301,7 +6215,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.36,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 139,
+      "rank": 137,
       "alert_candidate": false
     },
     {
@@ -6345,7 +6259,51 @@
       "pricing_confidence": "geen",
       "deal_score": 36.36,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 140,
+      "rank": 138,
+      "alert_candidate": false
+    },
+    {
+      "id": "mp:m2471618855",
+      "source": "Marktplaats",
+      "title": "Volkswagen up! 1.0 75PK 5-DEURS 2016 Zwart",
+      "description": "Volkswagen up! 5-Deurs | apple carplay | stoelverwarming nu onlangs nieuwe koppeling set zeer mooie, luxe uitgevoerde volkswagen up! Met 229.150 Km, een originele zwarte ",
+      "make": "Volkswagen",
+      "model": "Up",
+      "year": 2016,
+      "mileage": 229150,
+      "price": 4750.0,
+      "price_kind": "FIXED",
+      "fuel": "Benzine",
+      "transmission": "Handgeschakeld",
+      "city": "Utrecht",
+      "postcode": "",
+      "url": "https://www.marktplaats.nl/v/auto-s/volkswagen/m2471618855-volkswagen-up-1-0-75pk-5-deurs-2016-zwart",
+      "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/421d1677-a635-44ca-9153-298cd3140fb0?rule=ecg_mp_eps$_83.jpg",
+      "image_urls": [
+        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/421d1677-a635-44ca-9153-298cd3140fb0?rule=ecg_mp_eps$_83.jpg",
+        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/fce2c1d4-65c1-4f04-8335-3855e5290987?rule=ecg_mp_eps$_83.jpg"
+      ],
+      "damage": false,
+      "high_risk": false,
+      "price_unverified": false,
+      "price_warning": "",
+      "damage_note": "",
+      "seller_name": "",
+      "is_bid": false,
+      "comparables": 0,
+      "comparable_asking_prices": [],
+      "resale_low": null,
+      "resale_high": null,
+      "profit_low": null,
+      "profit_high": null,
+      "profit_note": "Geen betrouwbare doorverkoopschatting: te weinig vergelijkbare auto's met bouwjaar en km-stand.",
+      "estimated_repair": 250,
+      "estimated_other_costs": 175,
+      "total_investment": 5175.0,
+      "pricing_confidence": "geen",
+      "deal_score": 36.36,
+      "deal_label": "Niet voldoende vergelijkingsgegevens",
+      "rank": 139,
       "alert_candidate": false
     },
     {
@@ -6389,7 +6347,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.29,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 141,
+      "rank": 140,
       "alert_candidate": false
     },
     {
@@ -6435,7 +6393,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.29,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 142,
+      "rank": 141,
       "alert_candidate": false
     },
     {
@@ -6479,7 +6437,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.29,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 143,
+      "rank": 142,
       "alert_candidate": false
     },
     {
@@ -6523,7 +6481,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.29,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 144,
+      "rank": 143,
       "alert_candidate": false
     },
     {
@@ -6567,7 +6525,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.29,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 145,
+      "rank": 144,
       "alert_candidate": false
     },
     {
@@ -6611,7 +6569,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.16,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 146,
+      "rank": 145,
       "alert_candidate": false
     },
     {
@@ -6655,7 +6613,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.14,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 147,
+      "rank": 146,
       "alert_candidate": false
     },
     {
@@ -6699,7 +6657,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.14,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 148,
+      "rank": 147,
       "alert_candidate": false
     },
     {
@@ -6743,7 +6701,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.14,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 149,
+      "rank": 148,
       "alert_candidate": false
     },
     {
@@ -6787,7 +6745,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.14,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 150,
+      "rank": 149,
       "alert_candidate": false
     },
     {
@@ -6831,7 +6789,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.14,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 151,
+      "rank": 150,
       "alert_candidate": false
     },
     {
@@ -6875,7 +6833,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.08,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 152,
+      "rank": 151,
       "alert_candidate": false
     },
     {
@@ -6919,7 +6877,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.07,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 153,
+      "rank": 152,
       "alert_candidate": false
     },
     {
@@ -6963,7 +6921,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.07,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 154,
+      "rank": 153,
       "alert_candidate": false
     },
     {
@@ -7007,7 +6965,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.07,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 155,
+      "rank": 154,
       "alert_candidate": false
     },
     {
@@ -7051,7 +7009,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.07,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 156,
+      "rank": 155,
       "alert_candidate": false
     },
     {
@@ -7098,7 +7056,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.07,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 157,
+      "rank": 156,
       "alert_candidate": false
     },
     {
@@ -7142,7 +7100,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.07,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 158,
+      "rank": 157,
       "alert_candidate": false
     },
     {
@@ -7186,7 +7144,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.07,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 159,
+      "rank": 158,
       "alert_candidate": false
     },
     {
@@ -7232,7 +7190,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.07,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 160,
+      "rank": 159,
       "alert_candidate": false
     },
     {
@@ -7276,7 +7234,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.07,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 161,
+      "rank": 160,
       "alert_candidate": false
     },
     {
@@ -7320,7 +7278,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.07,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 162,
+      "rank": 161,
       "alert_candidate": false
     },
     {
@@ -7364,7 +7322,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.0,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 163,
+      "rank": 162,
       "alert_candidate": false
     },
     {
@@ -7408,7 +7366,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.0,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 164,
+      "rank": 163,
       "alert_candidate": false
     },
     {
@@ -7452,7 +7410,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.0,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 165,
+      "rank": 164,
       "alert_candidate": false
     },
     {
@@ -7496,7 +7454,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.0,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 166,
+      "rank": 165,
       "alert_candidate": false
     },
     {
@@ -7540,7 +7498,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36.0,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 167,
+      "rank": 166,
       "alert_candidate": false
     },
     {
@@ -7584,7 +7542,7 @@
       "pricing_confidence": "geen",
       "deal_score": 36,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 168,
+      "rank": 167,
       "alert_candidate": false
     },
     {
@@ -7628,7 +7586,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.96,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 169,
+      "rank": 168,
       "alert_candidate": false
     },
     {
@@ -7672,7 +7630,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.93,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 170,
+      "rank": 169,
       "alert_candidate": false
     },
     {
@@ -7718,7 +7676,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.93,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 171,
+      "rank": 170,
       "alert_candidate": false
     },
     {
@@ -7762,7 +7720,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.93,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 172,
+      "rank": 171,
       "alert_candidate": false
     },
     {
@@ -7809,7 +7767,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.93,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 173,
+      "rank": 172,
       "alert_candidate": false
     },
     {
@@ -7853,7 +7811,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.93,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 174,
+      "rank": 173,
       "alert_candidate": false
     },
     {
@@ -7897,7 +7855,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.93,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 175,
+      "rank": 174,
       "alert_candidate": false
     },
     {
@@ -7941,7 +7899,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.93,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 176,
+      "rank": 175,
       "alert_candidate": false
     },
     {
@@ -7985,7 +7943,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.93,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 177,
+      "rank": 176,
       "alert_candidate": false
     },
     {
@@ -8029,7 +7987,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.93,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 178,
+      "rank": 177,
       "alert_candidate": false
     },
     {
@@ -8073,7 +8031,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.93,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 179,
+      "rank": 178,
       "alert_candidate": false
     },
     {
@@ -8117,7 +8075,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.86,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 180,
+      "rank": 179,
       "alert_candidate": false
     },
     {
@@ -8161,7 +8119,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.86,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 181,
+      "rank": 180,
       "alert_candidate": false
     },
     {
@@ -8205,7 +8163,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.86,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 182,
+      "rank": 181,
       "alert_candidate": false
     },
     {
@@ -8249,7 +8207,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.86,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 183,
+      "rank": 182,
       "alert_candidate": false
     },
     {
@@ -8293,7 +8251,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.86,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 184,
+      "rank": 183,
       "alert_candidate": false
     },
     {
@@ -8337,7 +8295,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.86,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 185,
+      "rank": 184,
       "alert_candidate": false
     },
     {
@@ -8381,7 +8339,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.86,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 186,
+      "rank": 185,
       "alert_candidate": false
     },
     {
@@ -8425,7 +8383,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.86,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 187,
+      "rank": 186,
       "alert_candidate": false
     },
     {
@@ -8469,7 +8427,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.86,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 188,
+      "rank": 187,
       "alert_candidate": false
     },
     {
@@ -8513,7 +8471,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.86,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 189,
+      "rank": 188,
       "alert_candidate": false
     },
     {
@@ -8557,7 +8515,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.86,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 190,
+      "rank": 189,
       "alert_candidate": false
     },
     {
@@ -8601,7 +8559,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.86,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 191,
+      "rank": 190,
       "alert_candidate": false
     },
     {
@@ -8645,7 +8603,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.79,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 192,
+      "rank": 191,
       "alert_candidate": false
     },
     {
@@ -8689,7 +8647,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.79,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 193,
+      "rank": 192,
       "alert_candidate": false
     },
     {
@@ -8736,7 +8694,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.79,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 194,
+      "rank": 193,
       "alert_candidate": false
     },
     {
@@ -8783,7 +8741,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.79,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 195,
+      "rank": 194,
       "alert_candidate": false
     },
     {
@@ -8830,7 +8788,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.79,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 196,
+      "rank": 195,
       "alert_candidate": false
     },
     {
@@ -8877,7 +8835,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.79,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 197,
+      "rank": 196,
       "alert_candidate": false
     },
     {
@@ -8921,7 +8879,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.79,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 198,
+      "rank": 197,
       "alert_candidate": false
     },
     {
@@ -8965,7 +8923,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.79,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 199,
+      "rank": 198,
       "alert_candidate": false
     },
     {
@@ -9009,7 +8967,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.79,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 200,
+      "rank": 199,
       "alert_candidate": false
     },
     {
@@ -9053,7 +9011,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.79,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 201,
+      "rank": 200,
       "alert_candidate": false
     },
     {
@@ -9099,7 +9057,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.79,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 202,
+      "rank": 201,
       "alert_candidate": false
     },
     {
@@ -9143,7 +9101,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.79,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 203,
+      "rank": 202,
       "alert_candidate": false
     },
     {
@@ -9187,7 +9145,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.79,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 204,
+      "rank": 203,
       "alert_candidate": false
     },
     {
@@ -9234,7 +9192,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.79,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 205,
+      "rank": 204,
       "alert_candidate": false
     },
     {
@@ -9278,7 +9236,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.79,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 206,
+      "rank": 205,
       "alert_candidate": false
     },
     {
@@ -9322,7 +9280,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.79,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 207,
+      "rank": 206,
       "alert_candidate": false
     },
     {
@@ -9366,7 +9324,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.75,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 208,
+      "rank": 207,
       "alert_candidate": false
     },
     {
@@ -9410,7 +9368,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.73,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 209,
+      "rank": 208,
       "alert_candidate": false
     },
     {
@@ -9456,7 +9414,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.72,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 210,
+      "rank": 209,
       "alert_candidate": false
     },
     {
@@ -9500,7 +9458,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.72,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 211,
+      "rank": 210,
       "alert_candidate": false
     },
     {
@@ -9547,7 +9505,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.72,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 212,
+      "rank": 211,
       "alert_candidate": false
     },
     {
@@ -9591,7 +9549,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.72,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 213,
+      "rank": 212,
       "alert_candidate": false
     },
     {
@@ -9635,7 +9593,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.72,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 214,
+      "rank": 213,
       "alert_candidate": false
     },
     {
@@ -9679,7 +9637,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.72,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 215,
+      "rank": 214,
       "alert_candidate": false
     },
     {
@@ -9723,7 +9681,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.72,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 216,
+      "rank": 215,
       "alert_candidate": false
     },
     {
@@ -9767,7 +9725,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.72,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 217,
+      "rank": 216,
       "alert_candidate": false
     },
     {
@@ -9811,7 +9769,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.72,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 218,
+      "rank": 217,
       "alert_candidate": false
     },
     {
@@ -9855,7 +9813,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.71,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 219,
+      "rank": 218,
       "alert_candidate": false
     },
     {
@@ -9899,7 +9857,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.71,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 220,
+      "rank": 219,
       "alert_candidate": false
     },
     {
@@ -9946,7 +9904,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.71,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 221,
+      "rank": 220,
       "alert_candidate": false
     },
     {
@@ -9990,7 +9948,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.71,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 222,
+      "rank": 221,
       "alert_candidate": false
     },
     {
@@ -10034,7 +9992,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.71,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 223,
+      "rank": 222,
       "alert_candidate": false
     },
     {
@@ -10078,7 +10036,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.71,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 224,
+      "rank": 223,
       "alert_candidate": false
     },
     {
@@ -10122,7 +10080,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.71,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 225,
+      "rank": 224,
       "alert_candidate": false
     },
     {
@@ -10166,7 +10124,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.71,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 226,
+      "rank": 225,
       "alert_candidate": false
     },
     {
@@ -10210,7 +10168,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.71,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 227,
+      "rank": 226,
       "alert_candidate": false
     },
     {
@@ -10254,7 +10212,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.71,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 228,
+      "rank": 227,
       "alert_candidate": false
     },
     {
@@ -10298,7 +10256,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.71,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 229,
+      "rank": 228,
       "alert_candidate": false
     },
     {
@@ -10342,7 +10300,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.57,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 230,
+      "rank": 229,
       "alert_candidate": false
     },
     {
@@ -10386,7 +10344,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.57,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 231,
+      "rank": 230,
       "alert_candidate": false
     },
     {
@@ -10430,7 +10388,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.57,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 232,
+      "rank": 231,
       "alert_candidate": false
     },
     {
@@ -10474,7 +10432,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.57,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 233,
+      "rank": 232,
       "alert_candidate": false
     },
     {
@@ -10518,7 +10476,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.5,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 234,
+      "rank": 233,
       "alert_candidate": false
     },
     {
@@ -10562,7 +10520,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.5,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 235,
+      "rank": 234,
       "alert_candidate": false
     },
     {
@@ -10606,7 +10564,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.43,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 236,
+      "rank": 235,
       "alert_candidate": false
     },
     {
@@ -10650,7 +10608,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.43,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 237,
+      "rank": 236,
       "alert_candidate": false
     },
     {
@@ -10694,7 +10652,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.43,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 238,
+      "rank": 237,
       "alert_candidate": false
     },
     {
@@ -10741,7 +10699,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.43,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 239,
+      "rank": 238,
       "alert_candidate": false
     },
     {
@@ -10785,7 +10743,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.43,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 240,
+      "rank": 239,
       "alert_candidate": false
     },
     {
@@ -10829,7 +10787,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.43,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 241,
+      "rank": 240,
       "alert_candidate": false
     },
     {
@@ -10873,7 +10831,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.43,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 242,
+      "rank": 241,
       "alert_candidate": false
     },
     {
@@ -10917,7 +10875,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.43,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 243,
+      "rank": 242,
       "alert_candidate": false
     },
     {
@@ -10961,7 +10919,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.43,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 244,
+      "rank": 243,
       "alert_candidate": false
     },
     {
@@ -11005,7 +10963,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.43,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 245,
+      "rank": 244,
       "alert_candidate": false
     },
     {
@@ -11049,7 +11007,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.43,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 246,
+      "rank": 245,
       "alert_candidate": false
     },
     {
@@ -11093,7 +11051,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.43,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 247,
+      "rank": 246,
       "alert_candidate": false
     },
     {
@@ -11137,7 +11095,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.43,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 248,
+      "rank": 247,
       "alert_candidate": false
     },
     {
@@ -11181,7 +11139,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.43,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 249,
+      "rank": 248,
       "alert_candidate": false
     },
     {
@@ -11225,7 +11183,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.36,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 250,
+      "rank": 249,
       "alert_candidate": false
     },
     {
@@ -11260,6 +11218,50 @@
       "comparable_asking_prices": [
         1450.0
       ],
+      "resale_low": null,
+      "resale_high": null,
+      "profit_low": null,
+      "profit_high": null,
+      "profit_note": "Geen betrouwbare doorverkoopschatting: te weinig vergelijkbare auto's met bouwjaar en km-stand.",
+      "estimated_repair": 250,
+      "estimated_other_costs": 175,
+      "total_investment": 1675.0,
+      "pricing_confidence": "geen",
+      "deal_score": 35.36,
+      "deal_label": "Niet voldoende vergelijkingsgegevens",
+      "rank": 250,
+      "alert_candidate": false
+    },
+    {
+      "id": "mp:m2425955187",
+      "source": "Marktplaats",
+      "title": "Renault Clio 1.2 16V 75 pk 3D 2007 Zwart",
+      "description": "Leuke goedkope auto rijdt en schakelt goed",
+      "make": "Renault",
+      "model": "Clio",
+      "year": 2007,
+      "mileage": null,
+      "price": 1250.0,
+      "price_kind": "MIN_BID",
+      "fuel": "Benzine",
+      "transmission": "Handgeschakeld",
+      "city": "Zaandam",
+      "postcode": "",
+      "url": "https://www.marktplaats.nl/v/auto-s/renault/m2425955187-renault-clio-1-2-16v-75-pk-3d-2007-zwart",
+      "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/6e7f763a-e39c-40b5-bc1b-a83d9c95b385?rule=ecg_mp_eps$_83.jpg",
+      "image_urls": [
+        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/6e7f763a-e39c-40b5-bc1b-a83d9c95b385?rule=ecg_mp_eps$_83.jpg",
+        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/11db4e3a-d591-44da-95e5-2cfdde845ca0?rule=ecg_mp_eps$_83.jpg"
+      ],
+      "damage": false,
+      "high_risk": false,
+      "price_unverified": false,
+      "price_warning": "",
+      "damage_note": "",
+      "seller_name": "",
+      "is_bid": true,
+      "comparables": 0,
+      "comparable_asking_prices": [],
       "resale_low": null,
       "resale_high": null,
       "profit_low": null,
@@ -11894,50 +11896,6 @@
       "alert_candidate": false
     },
     {
-      "id": "mp:m2460343552",
-      "source": "Marktplaats",
-      "title": "Audi A4 2.0Fsi Automaat weg=weg meenemer",
-      "description": "Audi a4 2.0 Automaat | 2005 | apk 26-10-2027 | € 1.350 Te koop: donkerblauwe audi a4 2.0 Benzine automaat uit 2005. De auto rijdt, remt en schakelt goed en functioneert v",
-      "make": "Audi",
-      "model": "A4",
-      "year": 2005,
-      "mileage": 320649,
-      "price": 1350.0,
-      "price_kind": "MIN_BID",
-      "fuel": "Benzine",
-      "transmission": "Automaat",
-      "city": "Leiderdorp",
-      "postcode": "",
-      "url": "https://www.marktplaats.nl/v/auto-s/audi/m2460343552-audi-a4-2-0fsi-automaat-weg-weg-meenemer",
-      "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/daae8d46-6791-4d21-85e0-c98625f590df?rule=ecg_mp_eps$_83.jpg",
-      "image_urls": [
-        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/daae8d46-6791-4d21-85e0-c98625f590df?rule=ecg_mp_eps$_83.jpg",
-        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/9d236c52-438b-4287-8fac-0501f940acf5?rule=ecg_mp_eps$_83.jpg"
-      ],
-      "damage": false,
-      "high_risk": false,
-      "price_unverified": false,
-      "price_warning": "",
-      "damage_note": "",
-      "seller_name": "",
-      "is_bid": true,
-      "comparables": 0,
-      "comparable_asking_prices": [],
-      "resale_low": null,
-      "resale_high": null,
-      "profit_low": null,
-      "profit_high": null,
-      "profit_note": "Geen betrouwbare doorverkoopschatting: te weinig vergelijkbare auto's met bouwjaar en km-stand.",
-      "estimated_repair": 250,
-      "estimated_other_costs": 175,
-      "total_investment": 1775.0,
-      "pricing_confidence": "geen",
-      "deal_score": 35.21,
-      "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 266,
-      "alert_candidate": false
-    },
-    {
       "id": "mp:m2464686115",
       "source": "Marktplaats",
       "title": "Toyota Aygo 1.0 12V 2006",
@@ -11978,7 +11936,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.21,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 267,
+      "rank": 266,
       "alert_candidate": false
     },
     {
@@ -12022,7 +11980,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.21,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 268,
+      "rank": 267,
       "alert_candidate": false
     },
     {
@@ -12066,7 +12024,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.14,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 269,
+      "rank": 268,
       "alert_candidate": false
     },
     {
@@ -12110,7 +12068,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.14,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 270,
+      "rank": 269,
       "alert_candidate": false
     },
     {
@@ -12154,7 +12112,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.07,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 271,
+      "rank": 270,
       "alert_candidate": false
     },
     {
@@ -12198,7 +12156,7 @@
       "pricing_confidence": "geen",
       "deal_score": 35.07,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 272,
+      "rank": 271,
       "alert_candidate": false
     },
     {
@@ -12242,7 +12200,7 @@
       "pricing_confidence": "geen",
       "deal_score": 34.72,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 273,
+      "rank": 272,
       "alert_candidate": false
     },
     {
@@ -12286,7 +12244,7 @@
       "pricing_confidence": "geen",
       "deal_score": 34.64,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 274,
+      "rank": 273,
       "alert_candidate": false
     },
     {
@@ -12330,7 +12288,7 @@
       "pricing_confidence": "geen",
       "deal_score": 34.64,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 275,
+      "rank": 274,
       "alert_candidate": false
     },
     {
@@ -12374,7 +12332,7 @@
       "pricing_confidence": "geen",
       "deal_score": 34.43,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 276,
+      "rank": 275,
       "alert_candidate": false
     },
     {
@@ -12418,54 +12376,7 @@
       "pricing_confidence": "geen",
       "deal_score": 34.43,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 277,
-      "alert_candidate": false
-    },
-    {
-      "id": "mp:m2462965972",
-      "source": "Marktplaats",
-      "title": "Volkswagen Polo 1.2 Easyline, MOTOR DEFECT Inruil mogelijk.",
-      "description": "Algemene informatie aantal deuren: 5 kleur: zwart metallic technische informatie vermogen: 44 kw (60 pk) transmissie: 5 versnellingen, handgeschakeld bandenmaat: 185/60 r",
-      "make": "Volkswagen",
-      "model": "Polo",
-      "year": 2010,
-      "mileage": 259073,
-      "price": 749.0,
-      "price_kind": "FIXED",
-      "fuel": "Benzine",
-      "transmission": "Handgeschakeld",
-      "city": "Amersfoort",
-      "postcode": "",
-      "url": "https://www.marktplaats.nl/v/auto-s/volkswagen/m2462965972-volkswagen-polo-1-2-easyline-motor-defect-inruil-mogelijk",
-      "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/2585422f-b903-48a5-9e03-dcc6085d01e5?rule=ecg_mp_eps$_83.jpg",
-      "image_urls": [
-        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/2585422f-b903-48a5-9e03-dcc6085d01e5?rule=ecg_mp_eps$_83.jpg",
-        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/9f5ef035-5b71-4894-91ff-601b731eaeac?rule=ecg_mp_eps$_83.jpg"
-      ],
-      "damage": true,
-      "high_risk": false,
-      "price_unverified": false,
-      "price_warning": "",
-      "damage_note": "Schade/gebrek genoemd; reparatiekosten eerst bepalen",
-      "seller_name": "",
-      "is_bid": false,
-      "comparables": 2,
-      "comparable_asking_prices": [
-        999.0,
-        1150.0
-      ],
-      "resale_low": null,
-      "resale_high": null,
-      "profit_low": null,
-      "profit_high": null,
-      "profit_note": "Geen betrouwbare doorverkoopschatting: te weinig vergelijkbare auto's met bouwjaar en km-stand.",
-      "estimated_repair": 250,
-      "estimated_other_costs": 175,
-      "total_investment": 1174.0,
-      "pricing_confidence": "geen",
-      "deal_score": 34.07,
-      "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 282,
+      "rank": 276,
       "alert_candidate": false
     },
     {
@@ -12509,7 +12420,7 @@
       "pricing_confidence": "geen",
       "deal_score": 33.86,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 284,
+      "rank": 282,
       "alert_candidate": false
     },
     {
@@ -12555,7 +12466,7 @@
       "pricing_confidence": "geen",
       "deal_score": 33.79,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 285,
+      "rank": 283,
       "alert_candidate": false
     },
     {
@@ -12601,7 +12512,7 @@
       "pricing_confidence": "geen",
       "deal_score": 33.79,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 286,
+      "rank": 284,
       "alert_candidate": false
     },
     {
@@ -12648,7 +12559,7 @@
       "pricing_confidence": "geen",
       "deal_score": 33.73,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 287,
+      "rank": 285,
       "alert_candidate": false
     },
     {
@@ -12694,7 +12605,7 @@
       "pricing_confidence": "geen",
       "deal_score": 33.72,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 288,
+      "rank": 286,
       "alert_candidate": false
     },
     {
@@ -12735,7 +12646,7 @@
       "pricing_confidence": "geen",
       "deal_score": 33.57,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 291,
+      "rank": 289,
       "alert_candidate": false
     },
     {
@@ -12766,9 +12677,10 @@
       "damage_note": "Schade/gebrek genoemd; reparatiekosten eerst bepalen",
       "seller_name": "",
       "is_bid": false,
-      "comparables": 1,
+      "comparables": 2,
       "comparable_asking_prices": [
-        1000.0
+        1000.0,
+        1150.0
       ],
       "resale_low": null,
       "resale_high": null,
@@ -12781,7 +12693,7 @@
       "pricing_confidence": "geen",
       "deal_score": 33.57,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 292,
+      "rank": 290,
       "alert_candidate": false
     },
     {
@@ -12825,7 +12737,7 @@
       "pricing_confidence": "geen",
       "deal_score": 33.5,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 293,
+      "rank": 291,
       "alert_candidate": false
     },
     {
@@ -12871,7 +12783,7 @@
       "pricing_confidence": "geen",
       "deal_score": 33.43,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 294,
+      "rank": 292,
       "alert_candidate": false
     },
     {
@@ -12915,7 +12827,7 @@
       "pricing_confidence": "geen",
       "deal_score": 33.43,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 295,
+      "rank": 293,
       "alert_candidate": false
     },
     {
@@ -12959,7 +12871,7 @@
       "pricing_confidence": "geen",
       "deal_score": 33.36,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 296,
+      "rank": 294,
       "alert_candidate": false
     },
     {
@@ -13003,7 +12915,7 @@
       "pricing_confidence": "geen",
       "deal_score": 33.36,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 297,
+      "rank": 295,
       "alert_candidate": false
     },
     {
@@ -13050,7 +12962,51 @@
       "pricing_confidence": "geen",
       "deal_score": 33.07,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 298,
+      "rank": 296,
+      "alert_candidate": false
+    },
+    {
+      "id": "mp:m2471633004",
+      "source": "Marktplaats",
+      "title": "Peugeot 407 2.0 16V XT AUT 2005 Grijs",
+      "description": "Nette krachtige dealeronderhouden peugeot 407 (tot 121000km). Automaat. Lederen stuuromhulling. Carplay. Minder dan 150000km op de teller. Instructieboekje en onderhoudsb",
+      "make": "Peugeot",
+      "model": "407",
+      "year": 2005,
+      "mileage": 144000,
+      "price": 2900.0,
+      "price_kind": "MIN_BID",
+      "fuel": "Benzine",
+      "transmission": "Automaat",
+      "city": "Amsterdam",
+      "postcode": "",
+      "url": "https://www.marktplaats.nl/v/auto-s/peugeot/m2471633004-peugeot-407-2-0-16v-xt-aut-2005-grijs",
+      "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/75a3d18d-d0ba-4b46-b86a-b1d9f3dd8faa?rule=ecg_mp_eps$_83.jpg",
+      "image_urls": [
+        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/75a3d18d-d0ba-4b46-b86a-b1d9f3dd8faa?rule=ecg_mp_eps$_83.jpg",
+        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/ad533422-e8e3-4f24-99b2-3818f03b8287?rule=ecg_mp_eps$_83.jpg"
+      ],
+      "damage": false,
+      "high_risk": false,
+      "price_unverified": false,
+      "price_warning": "",
+      "damage_note": "",
+      "seller_name": "",
+      "is_bid": true,
+      "comparables": 0,
+      "comparable_asking_prices": [],
+      "resale_low": null,
+      "resale_high": null,
+      "profit_low": null,
+      "profit_high": null,
+      "profit_note": "Geen betrouwbare doorverkoopschatting: te weinig vergelijkbare auto's met bouwjaar en km-stand.",
+      "estimated_repair": 250,
+      "estimated_other_costs": 175,
+      "total_investment": 3325.0,
+      "pricing_confidence": "geen",
+      "deal_score": 33.0,
+      "deal_label": "Niet voldoende vergelijkingsgegevens",
+      "rank": 297,
       "alert_candidate": false
     },
     {
@@ -13094,7 +13050,7 @@
       "pricing_confidence": "geen",
       "deal_score": 32.93,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 299,
+      "rank": 298,
       "alert_candidate": false
     },
     {
@@ -13138,7 +13094,7 @@
       "pricing_confidence": "geen",
       "deal_score": 32.93,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 300,
+      "rank": 299,
       "alert_candidate": false
     },
     {
@@ -13182,7 +13138,7 @@
       "pricing_confidence": "geen",
       "deal_score": 32.86,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 301,
+      "rank": 300,
       "alert_candidate": false
     },
     {
@@ -13226,7 +13182,7 @@
       "pricing_confidence": "geen",
       "deal_score": 32.86,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 302,
+      "rank": 301,
       "alert_candidate": false
     },
     {
@@ -13270,7 +13226,7 @@
       "pricing_confidence": "geen",
       "deal_score": 32.57,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 303,
+      "rank": 302,
       "alert_candidate": false
     },
     {
@@ -13314,7 +13270,7 @@
       "pricing_confidence": "geen",
       "deal_score": 28.71,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 321,
+      "rank": 320,
       "alert_candidate": false
     },
     {
@@ -13358,7 +13314,7 @@
       "pricing_confidence": "geen",
       "deal_score": 28.64,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 322,
+      "rank": 321,
       "alert_candidate": false
     },
     {
@@ -13402,7 +13358,7 @@
       "pricing_confidence": "geen",
       "deal_score": 28.64,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 323,
+      "rank": 322,
       "alert_candidate": false
     },
     {
@@ -13446,7 +13402,7 @@
       "pricing_confidence": "geen",
       "deal_score": 28.61,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 324,
+      "rank": 323,
       "alert_candidate": false
     },
     {
@@ -13490,7 +13446,7 @@
       "pricing_confidence": "geen",
       "deal_score": 28.29,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 325,
+      "rank": 324,
       "alert_candidate": false
     },
     {
@@ -13534,7 +13490,7 @@
       "pricing_confidence": "geen",
       "deal_score": 28.21,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 326,
+      "rank": 325,
       "alert_candidate": false
     },
     {
@@ -13580,7 +13536,7 @@
       "pricing_confidence": "geen",
       "deal_score": 28.21,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 327,
+      "rank": 326,
       "alert_candidate": false
     },
     {
@@ -13624,7 +13580,7 @@
       "pricing_confidence": "geen",
       "deal_score": 28.21,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 328,
+      "rank": 327,
       "alert_candidate": false
     },
     {
@@ -13668,7 +13624,7 @@
       "pricing_confidence": "geen",
       "deal_score": 28.14,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 329,
+      "rank": 328,
       "alert_candidate": false
     },
     {
@@ -13714,7 +13670,7 @@
       "pricing_confidence": "geen",
       "deal_score": 28.14,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 330,
+      "rank": 329,
       "alert_candidate": false
     },
     {
@@ -13758,7 +13714,7 @@
       "pricing_confidence": "geen",
       "deal_score": 28.07,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 331,
+      "rank": 330,
       "alert_candidate": false
     },
     {
@@ -13802,7 +13758,7 @@
       "pricing_confidence": "geen",
       "deal_score": 28.0,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 332,
+      "rank": 331,
       "alert_candidate": false
     },
     {
@@ -13846,7 +13802,7 @@
       "pricing_confidence": "geen",
       "deal_score": 28.0,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 333,
+      "rank": 332,
       "alert_candidate": false
     },
     {
@@ -13890,7 +13846,7 @@
       "pricing_confidence": "geen",
       "deal_score": 27.93,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 334,
+      "rank": 333,
       "alert_candidate": false
     },
     {
@@ -13937,7 +13893,7 @@
       "pricing_confidence": "geen",
       "deal_score": 27.93,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 335,
+      "rank": 334,
       "alert_candidate": false
     },
     {
@@ -13981,7 +13937,7 @@
       "pricing_confidence": "geen",
       "deal_score": 27.93,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 336,
+      "rank": 335,
       "alert_candidate": false
     },
     {
@@ -14025,7 +13981,7 @@
       "pricing_confidence": "geen",
       "deal_score": 27.8,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 337,
+      "rank": 336,
       "alert_candidate": false
     },
     {
@@ -14069,7 +14025,7 @@
       "pricing_confidence": "geen",
       "deal_score": 27.79,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 338,
+      "rank": 337,
       "alert_candidate": false
     },
     {
@@ -14115,7 +14071,7 @@
       "pricing_confidence": "geen",
       "deal_score": 27.79,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 339,
+      "rank": 338,
       "alert_candidate": false
     },
     {
@@ -14159,7 +14115,7 @@
       "pricing_confidence": "geen",
       "deal_score": 27.71,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 340,
+      "rank": 339,
       "alert_candidate": false
     },
     {
@@ -14203,7 +14159,7 @@
       "pricing_confidence": "geen",
       "deal_score": 27.57,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 341,
+      "rank": 340,
       "alert_candidate": false
     },
     {
@@ -14247,7 +14203,7 @@
       "pricing_confidence": "geen",
       "deal_score": 27.36,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 342,
+      "rank": 341,
       "alert_candidate": false
     },
     {
@@ -14291,7 +14247,7 @@
       "pricing_confidence": "geen",
       "deal_score": 27.07,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 343,
+      "rank": 342,
       "alert_candidate": false
     },
     {
@@ -14335,7 +14291,7 @@
       "pricing_confidence": "geen",
       "deal_score": 25.93,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 344,
+      "rank": 343,
       "alert_candidate": false
     },
     {
@@ -14366,7 +14322,7 @@
       "damage_note": "",
       "seller_name": "",
       "is_bid": true,
-      "comparables": 28,
+      "comparables": 27,
       "comparable_asking_prices": [
         475.0,
         500.0,
@@ -14374,16 +14330,16 @@
         699.0,
         750.0
       ],
-      "resale_low": 748.5,
-      "resale_high": 878.24,
-      "profit_low": -176.5,
-      "profit_high": -46.76,
-      "profit_note": "Vraagprijsmediaan 28 vergelijkbare auto's, 75–88% als voorzichtig scenario; geen gerealiseerde verkoopprijzen. Reparatie €250 en overige kosten €175 zijn aannames.",
+      "resale_low": 747.75,
+      "resale_high": 877.36,
+      "profit_low": -177.25,
+      "profit_high": -47.64,
+      "profit_note": "Vraagprijsmediaan 27 vergelijkbare auto's, 75–88% als voorzichtig scenario; geen gerealiseerde verkoopprijzen. Reparatie €250 en overige kosten €175 zijn aannames.",
       "estimated_repair": 250,
       "estimated_other_costs": 175,
       "total_investment": 925.0,
       "pricing_confidence": "redelijk",
-      "deal_score": 9.69,
+      "deal_score": 9.68,
       "deal_label": "Geen positieve onderbouwde marge",
       "rank": 354,
       "alert_candidate": false
@@ -14435,7 +14391,7 @@
       "pricing_confidence": "redelijk",
       "deal_score": 9.41,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 366,
+      "rank": 365,
       "alert_candidate": false
     },
     {
@@ -14466,7 +14422,7 @@
       "damage_note": "",
       "seller_name": "",
       "is_bid": false,
-      "comparables": 23,
+      "comparables": 24,
       "comparable_asking_prices": [
         650.0,
         750.0,
@@ -14478,14 +14434,14 @@
       "resale_high": 879.12,
       "profit_low": -225.75,
       "profit_high": -95.88,
-      "profit_note": "Vraagprijsmediaan 23 vergelijkbare auto's, 75–88% als voorzichtig scenario; geen gerealiseerde verkoopprijzen. Reparatie €250 en overige kosten €175 zijn aannames.",
+      "profit_note": "Vraagprijsmediaan 24 vergelijkbare auto's, 75–88% als voorzichtig scenario; geen gerealiseerde verkoopprijzen. Reparatie €250 en overige kosten €175 zijn aannames.",
       "estimated_repair": 250,
       "estimated_other_costs": 175,
       "total_investment": 975.0,
       "pricing_confidence": "redelijk",
       "deal_score": 9.36,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 367,
+      "rank": 366,
       "alert_candidate": false
     },
     {
@@ -14535,7 +14491,7 @@
       "pricing_confidence": "redelijk",
       "deal_score": 9.36,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 368,
+      "rank": 367,
       "alert_candidate": false
     },
     {
@@ -14585,7 +14541,7 @@
       "pricing_confidence": "redelijk",
       "deal_score": 9.35,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 369,
+      "rank": 368,
       "alert_candidate": false
     },
     {
@@ -14635,7 +14591,7 @@
       "pricing_confidence": "redelijk",
       "deal_score": 9.34,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 370,
+      "rank": 369,
       "alert_candidate": false
     },
     {
@@ -14685,7 +14641,7 @@
       "pricing_confidence": "redelijk",
       "deal_score": 9.26,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 372,
+      "rank": 371,
       "alert_candidate": false
     },
     {
@@ -14735,7 +14691,7 @@
       "pricing_confidence": "redelijk",
       "deal_score": 9.07,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 376,
+      "rank": 375,
       "alert_candidate": false
     },
     {
@@ -14785,7 +14741,57 @@
       "pricing_confidence": "redelijk",
       "deal_score": 9.06,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 377,
+      "rank": 376,
+      "alert_candidate": false
+    },
+    {
+      "id": "mp:m2430902846",
+      "source": "Marktplaats",
+      "title": "Ford Focus 1.6 74KW Wagon 2007 Zwart",
+      "description": "Apk loopt tot januari 2027",
+      "make": "Ford",
+      "model": "Focus",
+      "year": 2007,
+      "mileage": 300000,
+      "price": 500.0,
+      "price_kind": "MIN_BID",
+      "fuel": "Benzine",
+      "transmission": "Handgeschakeld",
+      "city": "Woerden",
+      "postcode": "",
+      "url": "https://www.marktplaats.nl/v/auto-s/ford/m2430902846-ford-focus-1-6-74kw-wagon-2007-zwart",
+      "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/c5d82f85-75ae-4e7d-afac-cb67ffeba1b9?rule=ecg_mp_eps$_83.jpg",
+      "image_urls": [
+        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/c5d82f85-75ae-4e7d-afac-cb67ffeba1b9?rule=ecg_mp_eps$_83.jpg",
+        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/f8863b0c-3923-4e02-9ab2-f3b17d053587?rule=ecg_mp_eps$_83.jpg"
+      ],
+      "damage": false,
+      "high_risk": false,
+      "price_unverified": false,
+      "price_warning": "",
+      "damage_note": "",
+      "seller_name": "",
+      "is_bid": true,
+      "comparables": 30,
+      "comparable_asking_prices": [
+        498.0,
+        595.0,
+        599.0,
+        599.0,
+        600.0
+      ],
+      "resale_low": 646.88,
+      "resale_high": 759.0,
+      "profit_low": -278.12,
+      "profit_high": -166.0,
+      "profit_note": "Vraagprijsmediaan 30 vergelijkbare auto's, 75–88% als voorzichtig scenario; geen gerealiseerde verkoopprijzen. Reparatie €250 en overige kosten €175 zijn aannames.",
+      "estimated_repair": 250,
+      "estimated_other_costs": 175,
+      "total_investment": 925.0,
+      "pricing_confidence": "redelijk",
+      "deal_score": 8.89,
+      "deal_label": "Geen positieve onderbouwde marge",
+      "rank": 387,
       "alert_candidate": false
     },
     {
@@ -14835,29 +14841,29 @@
       "pricing_confidence": "redelijk",
       "deal_score": 8.87,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 390,
+      "rank": 391,
       "alert_candidate": false
     },
     {
-      "id": "mp:m2430902846",
+      "id": "mp:m2469409704",
       "source": "Marktplaats",
-      "title": "Ford Focus 1.6 74KW Wagon 2007 Zwart",
-      "description": "Apk loopt tot januari 2027",
+      "title": "Ford Focus 1.6-16V Cool Edition MEENEEMPRIJS/HANDELSPRIJS/EX",
+      "description": "Disclaimer: let op! Deze auto bieden wij aan voor een zeer lage meeneemprijs/handelsprijs/exportprijs!! De prijs is zo laag omdat deze door ons is ingeruild maar verder n",
       "make": "Ford",
       "model": "Focus",
-      "year": 2007,
-      "mileage": 300000,
-      "price": 500.0,
-      "price_kind": "MIN_BID",
+      "year": 2003,
+      "mileage": 262154,
+      "price": 550.0,
+      "price_kind": "FIXED",
       "fuel": "Benzine",
       "transmission": "Handgeschakeld",
-      "city": "Woerden",
+      "city": "Hellevoetsluis",
       "postcode": "",
-      "url": "https://www.marktplaats.nl/v/auto-s/ford/m2430902846-ford-focus-1-6-74kw-wagon-2007-zwart",
-      "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/c5d82f85-75ae-4e7d-afac-cb67ffeba1b9?rule=ecg_mp_eps$_83.jpg",
+      "url": "https://www.marktplaats.nl/v/auto-s/ford/m2469409704-ford-focus-1-6-16v-cool-edition-meeneemprijs-handelsprijs-ex",
+      "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/2929e3ab-08ac-4edc-b952-b7b1ae530ee5?rule=ecg_mp_eps$_83.jpg",
       "image_urls": [
-        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/c5d82f85-75ae-4e7d-afac-cb67ffeba1b9?rule=ecg_mp_eps$_83.jpg",
-        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/f8863b0c-3923-4e02-9ab2-f3b17d053587?rule=ecg_mp_eps$_83.jpg"
+        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/2929e3ab-08ac-4edc-b952-b7b1ae530ee5?rule=ecg_mp_eps$_83.jpg",
+        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/d2083d46-cbf2-4903-8156-94f7cf3671a3?rule=ecg_mp_eps$_83.jpg"
       ],
       "damage": false,
       "high_risk": false,
@@ -14865,27 +14871,27 @@
       "price_warning": "",
       "damage_note": "",
       "seller_name": "",
-      "is_bid": true,
-      "comparables": 30,
+      "is_bid": false,
+      "comparables": 25,
       "comparable_asking_prices": [
-        498.0,
+        550.0,
         595.0,
-        599.0,
+        595.0,
         599.0,
         600.0
       ],
-      "resale_low": 637.5,
-      "resale_high": 748.0,
-      "profit_low": -287.5,
-      "profit_high": -177.0,
-      "profit_note": "Vraagprijsmediaan 30 vergelijkbare auto's, 75–88% als voorzichtig scenario; geen gerealiseerde verkoopprijzen. Reparatie €250 en overige kosten €175 zijn aannames.",
+      "resale_low": 671.25,
+      "resale_high": 787.6,
+      "profit_low": -303.75,
+      "profit_high": -187.4,
+      "profit_note": "Vraagprijsmediaan 25 vergelijkbare auto's, 75–88% als voorzichtig scenario; geen gerealiseerde verkoopprijzen. Reparatie €250 en overige kosten €175 zijn aannames.",
       "estimated_repair": 250,
       "estimated_other_costs": 175,
-      "total_investment": 925.0,
+      "total_investment": 975.0,
       "pricing_confidence": "redelijk",
-      "deal_score": 8.82,
+      "deal_score": 8.75,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 396,
+      "rank": 402,
       "alert_candidate": false
     },
     {
@@ -14935,7 +14941,7 @@
       "pricing_confidence": "redelijk",
       "deal_score": 8.49,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 423,
+      "rank": 426,
       "alert_candidate": false
     },
     {
@@ -14985,7 +14991,7 @@
       "pricing_confidence": "redelijk",
       "deal_score": 8.42,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 426,
+      "rank": 428,
       "alert_candidate": false
     },
     {
@@ -15035,57 +15041,7 @@
       "pricing_confidence": "redelijk",
       "deal_score": 8.42,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 427,
-      "alert_candidate": false
-    },
-    {
-      "id": "mp:m2469409704",
-      "source": "Marktplaats",
-      "title": "Ford Focus 1.6-16V Cool Edition MEENEEMPRIJS/HANDELSPRIJS/EX",
-      "description": "Disclaimer: let op! Deze auto bieden wij aan voor een zeer lage meeneemprijs/handelsprijs/exportprijs!! De prijs is zo laag omdat deze door ons is ingeruild maar verder n",
-      "make": "Ford",
-      "model": "Focus",
-      "year": 2003,
-      "mileage": 262154,
-      "price": 550.0,
-      "price_kind": "FIXED",
-      "fuel": "Benzine",
-      "transmission": "Handgeschakeld",
-      "city": "Hellevoetsluis",
-      "postcode": "",
-      "url": "https://www.marktplaats.nl/v/auto-s/ford/m2469409704-ford-focus-1-6-16v-cool-edition-meeneemprijs-handelsprijs-ex",
-      "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/2929e3ab-08ac-4edc-b952-b7b1ae530ee5?rule=ecg_mp_eps$_83.jpg",
-      "image_urls": [
-        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/2929e3ab-08ac-4edc-b952-b7b1ae530ee5?rule=ecg_mp_eps$_83.jpg",
-        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/d2083d46-cbf2-4903-8156-94f7cf3671a3?rule=ecg_mp_eps$_83.jpg"
-      ],
-      "damage": false,
-      "high_risk": false,
-      "price_unverified": false,
-      "price_warning": "",
-      "damage_note": "",
-      "seller_name": "",
-      "is_bid": false,
-      "comparables": 24,
-      "comparable_asking_prices": [
-        550.0,
-        595.0,
-        595.0,
-        599.0,
-        600.0
-      ],
-      "resale_low": 616.88,
-      "resale_high": 723.8,
-      "profit_low": -358.12,
-      "profit_high": -251.2,
-      "profit_note": "Vraagprijsmediaan 24 vergelijkbare auto's, 75–88% als voorzichtig scenario; geen gerealiseerde verkoopprijzen. Reparatie €250 en overige kosten €175 zijn aannames.",
-      "estimated_repair": 250,
-      "estimated_other_costs": 175,
-      "total_investment": 975.0,
-      "pricing_confidence": "redelijk",
-      "deal_score": 8.33,
-      "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 437,
+      "rank": 429,
       "alert_candidate": false
     },
     {
@@ -15135,7 +15091,7 @@
       "pricing_confidence": "redelijk",
       "deal_score": 8.11,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 466,
+      "rank": 467,
       "alert_candidate": false
     },
     {
@@ -15185,7 +15141,7 @@
       "pricing_confidence": "redelijk",
       "deal_score": 8.1,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 469,
+      "rank": 470,
       "alert_candidate": false
     },
     {
@@ -15235,7 +15191,7 @@
       "pricing_confidence": "redelijk",
       "deal_score": 8.1,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 470,
+      "rank": 471,
       "alert_candidate": false
     },
     {
@@ -15285,7 +15241,7 @@
       "pricing_confidence": "redelijk",
       "deal_score": 7.83,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 509,
+      "rank": 510,
       "alert_candidate": false
     },
     {
@@ -15335,7 +15291,7 @@
       "pricing_confidence": "redelijk",
       "deal_score": 7.83,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 510,
+      "rank": 511,
       "alert_candidate": false
     },
     {
@@ -15385,7 +15341,7 @@
       "pricing_confidence": "redelijk",
       "deal_score": 7.74,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 518,
+      "rank": 521,
       "alert_candidate": false
     },
     {
@@ -15416,7 +15372,7 @@
       "damage_note": "",
       "seller_name": "",
       "is_bid": false,
-      "comparables": 33,
+      "comparables": 34,
       "comparable_asking_prices": [
         750.0,
         790.0,
@@ -15428,7 +15384,7 @@
       "resale_high": 1051.6,
       "profit_low": -528.75,
       "profit_high": -373.4,
-      "profit_note": "Vraagprijsmediaan 33 vergelijkbare auto's, 75–88% als voorzichtig scenario; geen gerealiseerde verkoopprijzen. Reparatie €250 en overige kosten €175 zijn aannames.",
+      "profit_note": "Vraagprijsmediaan 34 vergelijkbare auto's, 75–88% als voorzichtig scenario; geen gerealiseerde verkoopprijzen. Reparatie €250 en overige kosten €175 zijn aannames.",
       "estimated_repair": 250,
       "estimated_other_costs": 175,
       "total_investment": 1425.0,
@@ -15585,7 +15541,7 @@
       "pricing_confidence": "redelijk",
       "deal_score": 6.11,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 959,
+      "rank": 954,
       "alert_candidate": false
     },
     {
@@ -15635,7 +15591,7 @@
       "pricing_confidence": "redelijk",
       "deal_score": 5.85,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 1028,
+      "rank": 1026,
       "alert_candidate": false
     },
     {
@@ -15685,7 +15641,7 @@
       "pricing_confidence": "redelijk",
       "deal_score": 5.75,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 1065,
+      "rank": 1063,
       "alert_candidate": false
     },
     {
@@ -15735,7 +15691,7 @@
       "pricing_confidence": "redelijk",
       "deal_score": 5.29,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 1161,
+      "rank": 1154,
       "alert_candidate": false
     },
     {
@@ -15785,7 +15741,7 @@
       "pricing_confidence": "redelijk",
       "deal_score": 5.26,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 1164,
+      "rank": 1156,
       "alert_candidate": false
     },
     {
@@ -15835,7 +15791,7 @@
       "pricing_confidence": "redelijk",
       "deal_score": 5.12,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 1182,
+      "rank": 1179,
       "alert_candidate": false
     },
     {
@@ -15885,7 +15841,7 @@
       "pricing_confidence": "redelijk",
       "deal_score": 5.08,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 1192,
+      "rank": 1188,
       "alert_candidate": false
     },
     {
@@ -15935,7 +15891,7 @@
       "pricing_confidence": "redelijk",
       "deal_score": 5.01,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 1213,
+      "rank": 1210,
       "alert_candidate": false
     },
     {
@@ -15985,57 +15941,7 @@
       "pricing_confidence": "redelijk",
       "deal_score": 4.85,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 1230,
-      "alert_candidate": false
-    },
-    {
-      "id": "mp:m2471202267",
-      "source": "Marktplaats",
-      "title": "Toyota Aygo 1.0 3DRS 2008 Rood Nieuwe APK 26-11-27",
-      "description": "Betrouwbare toyota aygo 1.0 Benzine (2008) – goedkoop in gebruik! Wegens iets groters rijden mag de auto de deur uit. De auto rijdt en schakelt goed. Ben je op zoek naar ",
-      "make": "Toyota",
-      "model": "Aygo",
-      "year": 2008,
-      "mileage": 277777,
-      "price": 1500.0,
-      "price_kind": "MIN_BID",
-      "fuel": "Benzine",
-      "transmission": "Handgeschakeld",
-      "city": "Huizen",
-      "postcode": "",
-      "url": "https://www.marktplaats.nl/v/auto-s/toyota/m2471202267-toyota-aygo-1-0-3drs-2008-rood-nieuwe-apk-26-11-27",
-      "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/4f62a67a-8da9-40fd-be5b-b220c8c733bc?rule=ecg_mp_eps$_83.jpg",
-      "image_urls": [
-        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/4f62a67a-8da9-40fd-be5b-b220c8c733bc?rule=ecg_mp_eps$_83.jpg",
-        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/555a055c-5f41-45ba-a1c5-52e9cf9216f7?rule=ecg_mp_eps$_83.jpg"
-      ],
-      "damage": false,
-      "high_risk": false,
-      "price_unverified": false,
-      "price_warning": "",
-      "damage_note": "",
-      "seller_name": "",
-      "is_bid": true,
-      "comparables": 42,
-      "comparable_asking_prices": [
-        500.0,
-        500.0,
-        795.0,
-        995.0,
-        999.0
-      ],
-      "resale_low": 954.38,
-      "resale_high": 1119.8,
-      "profit_low": -970.62,
-      "profit_high": -805.2,
-      "profit_note": "Vraagprijsmediaan 42 vergelijkbare auto's, 75–88% als voorzichtig scenario; geen gerealiseerde verkoopprijzen. Reparatie €250 en overige kosten €175 zijn aannames.",
-      "estimated_repair": 250,
-      "estimated_other_costs": 175,
-      "total_investment": 1925.0,
-      "pricing_confidence": "redelijk",
-      "deal_score": 4.63,
-      "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 1283,
+      "rank": 1225,
       "alert_candidate": false
     },
     {
@@ -16085,7 +15991,7 @@
       "pricing_confidence": "redelijk",
       "deal_score": 4.35,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 1293,
+      "rank": 1291,
       "alert_candidate": false
     },
     {
@@ -16135,7 +16041,7 @@
       "pricing_confidence": "redelijk",
       "deal_score": 4.12,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 1294,
+      "rank": 1292,
       "alert_candidate": false
     },
     {
@@ -16185,7 +16091,7 @@
       "pricing_confidence": "redelijk",
       "deal_score": 3.64,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 1300,
+      "rank": 1298,
       "alert_candidate": false
     },
     {
@@ -16235,7 +16141,7 @@
       "pricing_confidence": "redelijk",
       "deal_score": 3.62,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 1301,
+      "rank": 1299,
       "alert_candidate": false
     },
     {
@@ -16285,7 +16191,7 @@
       "pricing_confidence": "redelijk",
       "deal_score": 3.55,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 1302,
+      "rank": 1300,
       "alert_candidate": false
     },
     {
@@ -16335,7 +16241,7 @@
       "pricing_confidence": "redelijk",
       "deal_score": 3.33,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 1308,
+      "rank": 1306,
       "alert_candidate": false
     },
     {
@@ -16385,7 +16291,7 @@
       "pricing_confidence": "redelijk",
       "deal_score": 3.33,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 1309,
+      "rank": 1307,
       "alert_candidate": false
     },
     {
@@ -16435,7 +16341,7 @@
       "pricing_confidence": "redelijk",
       "deal_score": 3.33,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 1310,
+      "rank": 1308,
       "alert_candidate": false
     },
     {
@@ -16485,7 +16391,7 @@
       "pricing_confidence": "redelijk",
       "deal_score": 3.33,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 1316,
+      "rank": 1314,
       "alert_candidate": false
     },
     {
@@ -16535,7 +16441,7 @@
       "pricing_confidence": "redelijk",
       "deal_score": 3.33,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 1317,
+      "rank": 1315,
       "alert_candidate": false
     },
     {
@@ -16585,14 +16491,14 @@
       "pricing_confidence": "redelijk",
       "deal_score": 3.33,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 1318,
+      "rank": 1316,
       "alert_candidate": false
     },
     {
       "id": "mp:m2470113991",
       "source": "Marktplaats",
-      "title": "Hyundai Getz 1.4 5DRS 2007 Blauw",
-      "description": "Te koop nog nette hyundai met weinig kilometers. 1.4 16V altijd netjes bijgehouden.",
+      "title": "Hyundai Getz 1.4 5DRS 2007 Blauw 68600km",
+      "description": "Te koop nog nette hyundai met weinig kilometers.68600Km 1.4 16V altijd netjes bijgehouden.",
       "make": "Hyundai",
       "model": "Getz",
       "year": 2007,
@@ -16603,7 +16509,7 @@
       "transmission": "Handgeschakeld",
       "city": "Spijkenisse",
       "postcode": "",
-      "url": "https://www.marktplaats.nl/v/auto-s/hyundai/m2470113991-hyundai-getz-1-4-5drs-2007-blauw",
+      "url": "https://www.marktplaats.nl/v/auto-s/hyundai/m2470113991-hyundai-getz-1-4-5drs-2007-blauw-68600km",
       "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/2cd15db5-3cfa-4596-9d48-576dfac442f1?rule=ecg_mp_eps$_83.jpg",
       "image_urls": [
         "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/2cd15db5-3cfa-4596-9d48-576dfac442f1?rule=ecg_mp_eps$_83.jpg",
@@ -16635,7 +16541,7 @@
       "pricing_confidence": "redelijk",
       "deal_score": 3.33,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 1319,
+      "rank": 1317,
       "alert_candidate": false
     },
     {
@@ -16685,7 +16591,7 @@
       "pricing_confidence": "redelijk",
       "deal_score": 3.33,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 1320,
+      "rank": 1318,
       "alert_candidate": false
     },
     {
@@ -16735,7 +16641,7 @@
       "pricing_confidence": "redelijk",
       "deal_score": 3.33,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 1321,
+      "rank": 1319,
       "alert_candidate": false
     },
     {
@@ -16785,7 +16691,7 @@
       "pricing_confidence": "redelijk",
       "deal_score": 3.33,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 1322,
+      "rank": 1320,
       "alert_candidate": false
     },
     {
@@ -16835,7 +16741,7 @@
       "pricing_confidence": "redelijk",
       "deal_score": 1.76,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 1330,
+      "rank": 1328,
       "alert_candidate": false
     },
     {
@@ -16874,18 +16780,18 @@
         795.0,
         799.0
       ],
-      "resale_low": 749.25,
-      "resale_high": 879.12,
-      "profit_low": -170.75,
-      "profit_high": -40.88,
+      "resale_low": 748.5,
+      "resale_high": 878.24,
+      "profit_low": -171.5,
+      "profit_high": -41.76,
       "profit_note": "Vraagprijsmediaan 22 vergelijkbare auto's, 75–88% als voorzichtig scenario; geen gerealiseerde verkoopprijzen. Reparatie €250 en overige kosten €175 zijn aannames.",
       "estimated_repair": 250,
       "estimated_other_costs": 175,
       "total_investment": 920.0,
       "pricing_confidence": "redelijk",
-      "deal_score": 1.73,
+      "deal_score": 1.72,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 1331,
+      "rank": 1329,
       "alert_candidate": false
     },
     {
@@ -16916,7 +16822,7 @@
       "damage_note": "Schade/gebrek genoemd; reparatiekosten eerst bepalen",
       "seller_name": "",
       "is_bid": false,
-      "comparables": 7,
+      "comparables": 8,
       "comparable_asking_prices": [
         799.0,
         1090.0,
@@ -16924,18 +16830,66 @@
         1200.0,
         1250.0
       ],
-      "resale_low": 900.0,
-      "resale_high": 1056.0,
-      "profit_low": -275.0,
-      "profit_high": -119.0,
-      "profit_note": "Vraagprijsmediaan 7 vergelijkbare auto's, 75–88% als voorzichtig scenario; geen gerealiseerde verkoopprijzen. Reparatie €250 en overige kosten €175 zijn aannames.",
+      "resale_low": 918.75,
+      "resale_high": 1078.0,
+      "profit_low": -256.25,
+      "profit_high": -97.0,
+      "profit_note": "Vraagprijsmediaan 8 vergelijkbare auto's, 75–88% als voorzichtig scenario; geen gerealiseerde verkoopprijzen. Reparatie €250 en overige kosten €175 zijn aannames.",
       "estimated_repair": 250,
       "estimated_other_costs": 175,
       "total_investment": 1175.0,
       "pricing_confidence": "redelijk",
-      "deal_score": 1.21,
+      "deal_score": 1.35,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 1332,
+      "rank": 1330,
+      "alert_candidate": false
+    },
+    {
+      "id": "mp:m2462965972",
+      "source": "Marktplaats",
+      "title": "Volkswagen Polo 1.2 Easyline, MOTOR DEFECT Inruil mogelijk.",
+      "description": "Algemene informatie aantal deuren: 5 kleur: zwart metallic technische informatie vermogen: 44 kw (60 pk) transmissie: 5 versnellingen, handgeschakeld bandenmaat: 185/60 r",
+      "make": "Volkswagen",
+      "model": "Polo",
+      "year": 2010,
+      "mileage": 259073,
+      "price": 749.0,
+      "price_kind": "FIXED",
+      "fuel": "Benzine",
+      "transmission": "Handgeschakeld",
+      "city": "Amersfoort",
+      "postcode": "",
+      "url": "https://www.marktplaats.nl/v/auto-s/volkswagen/m2462965972-volkswagen-polo-1-2-easyline-motor-defect-inruil-mogelijk",
+      "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/2585422f-b903-48a5-9e03-dcc6085d01e5?rule=ecg_mp_eps$_83.jpg",
+      "image_urls": [
+        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/2585422f-b903-48a5-9e03-dcc6085d01e5?rule=ecg_mp_eps$_83.jpg",
+        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/9f5ef035-5b71-4894-91ff-601b731eaeac?rule=ecg_mp_eps$_83.jpg"
+      ],
+      "damage": true,
+      "high_risk": false,
+      "price_unverified": false,
+      "price_warning": "",
+      "damage_note": "Schade/gebrek genoemd; reparatiekosten eerst bepalen",
+      "seller_name": "",
+      "is_bid": false,
+      "comparables": 3,
+      "comparable_asking_prices": [
+        999.0,
+        1150.0,
+        1150.0
+      ],
+      "resale_low": 862.5,
+      "resale_high": 1012.0,
+      "profit_low": -311.5,
+      "profit_high": -162.0,
+      "profit_note": "Vraagprijsmediaan 3 vergelijkbare auto's, 75–88% als voorzichtig scenario; geen gerealiseerde verkoopprijzen. Reparatie €250 en overige kosten €175 zijn aannames.",
+      "estimated_repair": 250,
+      "estimated_other_costs": 175,
+      "total_investment": 1174.0,
+      "pricing_confidence": "beperkt",
+      "deal_score": 0.92,
+      "deal_label": "Geen positieve onderbouwde marge",
+      "rank": 1331,
       "alert_candidate": false
     },
     {
@@ -16985,7 +16939,7 @@
       "pricing_confidence": "redelijk",
       "deal_score": 0.52,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 1333,
+      "rank": 1332,
       "alert_candidate": false
     },
     {
@@ -17035,7 +16989,7 @@
       "pricing_confidence": "redelijk",
       "deal_score": 0.48,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 1334,
+      "rank": 1333,
       "alert_candidate": false
     },
     {
@@ -17084,6 +17038,56 @@
       "total_investment": 1100.0,
       "pricing_confidence": "redelijk",
       "deal_score": 0.24,
+      "deal_label": "Geen positieve onderbouwde marge",
+      "rank": 1334,
+      "alert_candidate": false
+    },
+    {
+      "id": "mp:m2470961479",
+      "source": "Marktplaats",
+      "title": "Kia Picanto 1.0 2005 Zwart",
+      "description": "Altijd goed onderhoude auto. Aan de buitenkant is het niet de mooiste auto, wat krassen, linksvoor een deuk zie foto maar onder de motorkap is die top. Apk tot 20-01-2027",
+      "make": "Kia",
+      "model": "Picanto",
+      "year": 2005,
+      "mileage": 102005,
+      "price": 950.0,
+      "price_kind": "MIN_BID",
+      "fuel": "Benzine",
+      "transmission": "Handgeschakeld",
+      "city": "Weesp",
+      "postcode": "",
+      "url": "https://www.marktplaats.nl/v/auto-s/kia/m2470961479-kia-picanto-1-0-2005-zwart",
+      "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/afe7042e-7754-420c-9983-e27da12e457b?rule=ecg_mp_eps$_83.jpg",
+      "image_urls": [
+        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/afe7042e-7754-420c-9983-e27da12e457b?rule=ecg_mp_eps$_83.jpg",
+        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/8ffd8be1-fec7-49c9-b92a-cad953b9780a?rule=ecg_mp_eps$_83.jpg"
+      ],
+      "damage": true,
+      "high_risk": false,
+      "price_unverified": false,
+      "price_warning": "",
+      "damage_note": "Schade/gebrek genoemd; reparatiekosten eerst bepalen",
+      "seller_name": "",
+      "is_bid": true,
+      "comparables": 7,
+      "comparable_asking_prices": [
+        799.0,
+        1090.0,
+        1200.0,
+        1250.0,
+        1300.0
+      ],
+      "resale_low": 937.5,
+      "resale_high": 1100.0,
+      "profit_low": -437.5,
+      "profit_high": -275.0,
+      "profit_note": "Vraagprijsmediaan 7 vergelijkbare auto's, 75–88% als voorzichtig scenario; geen gerealiseerde verkoopprijzen. Reparatie €250 en overige kosten €175 zijn aannames.",
+      "estimated_repair": 250,
+      "estimated_other_costs": 175,
+      "total_investment": 1375.0,
+      "pricing_confidence": "redelijk",
+      "deal_score": 0.17,
       "deal_label": "Geen positieve onderbouwde marge",
       "rank": 1335,
       "alert_candidate": false
@@ -17189,56 +17193,6 @@
       "alert_candidate": false
     },
     {
-      "id": "mp:m2470961479",
-      "source": "Marktplaats",
-      "title": "Kia Picanto 1.0 2005 Zwart",
-      "description": "Altijd goed onderhoude auto. Aan de buitenkant is het niet de mooiste auto, wat krassen, linksvoor een deuk zie foto maar onder de motorkap is die top. Apk tot 20-01-2027",
-      "make": "Kia",
-      "model": "Picanto",
-      "year": 2005,
-      "mileage": 102005,
-      "price": 950.0,
-      "price_kind": "MIN_BID",
-      "fuel": "Benzine",
-      "transmission": "Handgeschakeld",
-      "city": "Weesp",
-      "postcode": "",
-      "url": "https://www.marktplaats.nl/v/auto-s/kia/m2470961479-kia-picanto-1-0-2005-zwart",
-      "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/afe7042e-7754-420c-9983-e27da12e457b?rule=ecg_mp_eps$_83.jpg",
-      "image_urls": [
-        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/afe7042e-7754-420c-9983-e27da12e457b?rule=ecg_mp_eps$_83.jpg",
-        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/8ffd8be1-fec7-49c9-b92a-cad953b9780a?rule=ecg_mp_eps$_83.jpg"
-      ],
-      "damage": true,
-      "high_risk": false,
-      "price_unverified": false,
-      "price_warning": "",
-      "damage_note": "Schade/gebrek genoemd; reparatiekosten eerst bepalen",
-      "seller_name": "",
-      "is_bid": true,
-      "comparables": 6,
-      "comparable_asking_prices": [
-        799.0,
-        1090.0,
-        1200.0,
-        1250.0,
-        1300.0
-      ],
-      "resale_low": 918.75,
-      "resale_high": 1078.0,
-      "profit_low": -456.25,
-      "profit_high": -297.0,
-      "profit_note": "Vraagprijsmediaan 6 vergelijkbare auto's, 75–88% als voorzichtig scenario; geen gerealiseerde verkoopprijzen. Reparatie €250 en overige kosten €175 zijn aannames.",
-      "estimated_repair": 250,
-      "estimated_other_costs": 175,
-      "total_investment": 1375.0,
-      "pricing_confidence": "redelijk",
-      "deal_score": 0.02,
-      "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 1338,
-      "alert_candidate": false
-    },
-    {
       "id": "mp:m2467209459",
       "source": "Marktplaats",
       "title": "Renault Clio 1.2 Benzine/Zuinig – APK bij aflevering",
@@ -17285,7 +17239,7 @@
       "pricing_confidence": "beperkt",
       "deal_score": -0.16,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 1339,
+      "rank": 1338,
       "alert_candidate": false
     },
     {
@@ -17333,6 +17287,56 @@
       "pricing_confidence": "beperkt",
       "deal_score": -0.36,
       "deal_label": "Geen positieve onderbouwde marge",
+      "rank": 1339,
+      "alert_candidate": false
+    },
+    {
+      "id": "mp:m2462359648",
+      "source": "Marktplaats",
+      "title": "Volkswagen Polo airco,4 deurs Versnellingsbak hoorbaar kapot",
+      "description": "Super nette volkswagen polo! Airco, 4 goede banden, versnellingsbak hoorbaar, voorraam kapot ( zie foto ) prijs €850 algemene informatie aantal deuren: 5 kleur: blauw tec",
+      "make": "Volkswagen",
+      "model": "Polo",
+      "year": 2008,
+      "mileage": 255804,
+      "price": 850.0,
+      "price_kind": "FIXED",
+      "fuel": "Benzine",
+      "transmission": "Handgeschakeld",
+      "city": "Dordrecht",
+      "postcode": "",
+      "url": "https://www.marktplaats.nl/v/auto-s/volkswagen/m2462359648-volkswagen-polo-airco-4-deurs-versnellingsbak-hoorbaar-kapot",
+      "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/bcbab52b-c0c8-40d1-8163-e28a58cc1421?rule=ecg_mp_eps$_83.jpg",
+      "image_urls": [
+        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/bcbab52b-c0c8-40d1-8163-e28a58cc1421?rule=ecg_mp_eps$_83.jpg",
+        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/28b8693d-a3fd-4c77-97b8-9fd0a749eaf0?rule=ecg_mp_eps$_83.jpg"
+      ],
+      "damage": true,
+      "high_risk": false,
+      "price_unverified": false,
+      "price_warning": "",
+      "damage_note": "Schade/gebrek genoemd; reparatiekosten eerst bepalen",
+      "seller_name": "",
+      "is_bid": false,
+      "comparables": 9,
+      "comparable_asking_prices": [
+        645.0,
+        650.0,
+        700.0,
+        750.0,
+        999.0
+      ],
+      "resale_low": 749.25,
+      "resale_high": 879.12,
+      "profit_low": -525.75,
+      "profit_high": -395.88,
+      "profit_note": "Vraagprijsmediaan 9 vergelijkbare auto's, 75–88% als voorzichtig scenario; geen gerealiseerde verkoopprijzen. Reparatie €250 en overige kosten €175 zijn aannames.",
+      "estimated_repair": 250,
+      "estimated_other_costs": 175,
+      "total_investment": 1275.0,
+      "pricing_confidence": "redelijk",
+      "deal_score": -0.64,
+      "deal_label": "Geen positieve onderbouwde marge",
       "rank": 1340,
       "alert_candidate": false
     },
@@ -17364,7 +17368,7 @@
       "damage_note": "Schade/gebrek genoemd; reparatiekosten eerst bepalen",
       "seller_name": "",
       "is_bid": false,
-      "comparables": 24,
+      "comparables": 23,
       "comparable_asking_prices": [
         499.0,
         595.0,
@@ -17372,16 +17376,16 @@
         700.0,
         700.0
       ],
-      "resale_low": 675.0,
-      "resale_high": 792.0,
-      "profit_low": -500.0,
-      "profit_high": -383.0,
-      "profit_note": "Vraagprijsmediaan 24 vergelijkbare auto's, 75–88% als voorzichtig scenario; geen gerealiseerde verkoopprijzen. Reparatie €250 en overige kosten €175 zijn aannames.",
+      "resale_low": 637.5,
+      "resale_high": 748.0,
+      "profit_low": -537.5,
+      "profit_high": -427.0,
+      "profit_note": "Vraagprijsmediaan 23 vergelijkbare auto's, 75–88% als voorzichtig scenario; geen gerealiseerde verkoopprijzen. Reparatie €250 en overige kosten €175 zijn aannames.",
       "estimated_repair": 250,
       "estimated_other_costs": 175,
       "total_investment": 1175.0,
       "pricing_confidence": "redelijk",
-      "deal_score": -0.55,
+      "deal_score": -0.85,
       "deal_label": "Geen positieve onderbouwde marge",
       "rank": 1341,
       "alert_candidate": false
@@ -17514,7 +17518,7 @@
       "damage_note": "Schade/gebrek genoemd; reparatiekosten eerst bepalen",
       "seller_name": "",
       "is_bid": true,
-      "comparables": 46,
+      "comparables": 45,
       "comparable_asking_prices": [
         499.0,
         699.0,
@@ -17522,11 +17526,11 @@
         750.0,
         795.0
       ],
-      "resale_low": 787.12,
-      "resale_high": 923.56,
-      "profit_low": -636.88,
-      "profit_high": -500.44,
-      "profit_note": "Vraagprijsmediaan 46 vergelijkbare auto's, 75–88% als voorzichtig scenario; geen gerealiseerde verkoopprijzen. Reparatie €250 en overige kosten €175 zijn aannames.",
+      "resale_low": 786.75,
+      "resale_high": 923.12,
+      "profit_low": -637.25,
+      "profit_high": -500.88,
+      "profit_note": "Vraagprijsmediaan 45 vergelijkbare auto's, 75–88% als voorzichtig scenario; geen gerealiseerde verkoopprijzen. Reparatie €250 en overige kosten €175 zijn aannames.",
       "estimated_repair": 250,
       "estimated_other_costs": 175,
       "total_investment": 1424.0,
@@ -17534,56 +17538,6 @@
       "deal_score": -1.34,
       "deal_label": "Geen positieve onderbouwde marge",
       "rank": 1344,
-      "alert_candidate": false
-    },
-    {
-      "id": "mp:m2462359648",
-      "source": "Marktplaats",
-      "title": "Volkswagen Polo airco,4 deurs Versnellingsbak hoorbaar kapot",
-      "description": "Super nette volkswagen polo! Airco, 4 goede banden, versnellingsbak hoorbaar, voorraam kapot ( zie foto ) prijs €850 algemene informatie aantal deuren: 5 kleur: blauw tec",
-      "make": "Volkswagen",
-      "model": "Polo",
-      "year": 2008,
-      "mileage": 255804,
-      "price": 850.0,
-      "price_kind": "FIXED",
-      "fuel": "Benzine",
-      "transmission": "Handgeschakeld",
-      "city": "Dordrecht",
-      "postcode": "",
-      "url": "https://www.marktplaats.nl/v/auto-s/volkswagen/m2462359648-volkswagen-polo-airco-4-deurs-versnellingsbak-hoorbaar-kapot",
-      "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/bcbab52b-c0c8-40d1-8163-e28a58cc1421?rule=ecg_mp_eps$_83.jpg",
-      "image_urls": [
-        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/bcbab52b-c0c8-40d1-8163-e28a58cc1421?rule=ecg_mp_eps$_83.jpg",
-        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/28b8693d-a3fd-4c77-97b8-9fd0a749eaf0?rule=ecg_mp_eps$_83.jpg"
-      ],
-      "damage": true,
-      "high_risk": false,
-      "price_unverified": false,
-      "price_warning": "",
-      "damage_note": "Schade/gebrek genoemd; reparatiekosten eerst bepalen",
-      "seller_name": "",
-      "is_bid": false,
-      "comparables": 8,
-      "comparable_asking_prices": [
-        645.0,
-        650.0,
-        700.0,
-        750.0,
-        999.0
-      ],
-      "resale_low": 655.88,
-      "resale_high": 769.56,
-      "profit_low": -619.12,
-      "profit_high": -505.44,
-      "profit_note": "Vraagprijsmediaan 8 vergelijkbare auto's, 75–88% als voorzichtig scenario; geen gerealiseerde verkoopprijzen. Reparatie €250 en overige kosten €175 zijn aannames.",
-      "estimated_repair": 250,
-      "estimated_other_costs": 175,
-      "total_investment": 1275.0,
-      "pricing_confidence": "redelijk",
-      "deal_score": -1.37,
-      "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 1345,
       "alert_candidate": false
     },
     {
@@ -17631,7 +17585,7 @@
       "pricing_confidence": "beperkt",
       "deal_score": -1.59,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 1346,
+      "rank": 1345,
       "alert_candidate": false
     },
     {
@@ -17662,9 +17616,8 @@
       "damage_note": "Schade/gebrek genoemd; reparatiekosten eerst bepalen",
       "seller_name": "",
       "is_bid": false,
-      "comparables": 5,
+      "comparables": 4,
       "comparable_asking_prices": [
-        850.0,
         950.0,
         950.0,
         950.0,
@@ -17674,64 +17627,14 @@
       "resale_high": 836.0,
       "profit_low": -662.5,
       "profit_high": -539.0,
-      "profit_note": "Vraagprijsmediaan 5 vergelijkbare auto's, 75–88% als voorzichtig scenario; geen gerealiseerde verkoopprijzen. Reparatie €250 en overige kosten €175 zijn aannames.",
+      "profit_note": "Vraagprijsmediaan 4 vergelijkbare auto's, 75–88% als voorzichtig scenario; geen gerealiseerde verkoopprijzen. Reparatie €250 en overige kosten €175 zijn aannames.",
       "estimated_repair": 250,
       "estimated_other_costs": 175,
       "total_investment": 1375.0,
       "pricing_confidence": "beperkt",
       "deal_score": -1.59,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 1347,
-      "alert_candidate": false
-    },
-    {
-      "id": "mp:m2461038333",
-      "source": "Marktplaats",
-      "title": "Volkswagen Golf 1.9 TDI 77KW Variant 2008 Grijs",
-      "description": "Volkswagen golf variant 1.9 Tdi bouwjaar 2008 airco rijd en schakelt goed geen apk meer",
-      "make": "Volkswagen",
-      "model": "Golf",
-      "year": 2008,
-      "mileage": 331055,
-      "price": 1050.0,
-      "price_kind": "MIN_BID",
-      "fuel": "Diesel",
-      "transmission": "Handgeschakeld",
-      "city": "Eindhoven",
-      "postcode": "",
-      "url": "https://www.marktplaats.nl/v/auto-s/volkswagen/m2461038333-volkswagen-golf-1-9-tdi-77kw-variant-2008-grijs",
-      "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b6500d17-a6e7-4098-9e59-574c4ea50b52?rule=ecg_mp_eps$_83.jpg",
-      "image_urls": [
-        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b6500d17-a6e7-4098-9e59-574c4ea50b52?rule=ecg_mp_eps$_83.jpg",
-        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/28f0b851-3771-46c3-8558-b676b612d0a1?rule=ecg_mp_eps$_83.jpg"
-      ],
-      "damage": true,
-      "high_risk": false,
-      "price_unverified": false,
-      "price_warning": "",
-      "damage_note": "Schade/gebrek genoemd; reparatiekosten eerst bepalen",
-      "seller_name": "",
-      "is_bid": true,
-      "comparables": 12,
-      "comparable_asking_prices": [
-        650.0,
-        750.0,
-        950.0,
-        950.0,
-        995.0
-      ],
-      "resale_low": 787.12,
-      "resale_high": 923.56,
-      "profit_low": -687.88,
-      "profit_high": -551.44,
-      "profit_note": "Vraagprijsmediaan 12 vergelijkbare auto's, 75–88% als voorzichtig scenario; geen gerealiseerde verkoopprijzen. Reparatie €250 en overige kosten €175 zijn aannames.",
-      "estimated_repair": 250,
-      "estimated_other_costs": 175,
-      "total_investment": 1475.0,
-      "pricing_confidence": "redelijk",
-      "deal_score": -1.68,
-      "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 1348,
+      "rank": 1346,
       "alert_candidate": false
     },
     {
@@ -17781,7 +17684,7 @@
       "pricing_confidence": "redelijk",
       "deal_score": -1.71,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 1349,
+      "rank": 1347,
       "alert_candidate": false
     },
     {
@@ -17831,7 +17734,57 @@
       "pricing_confidence": "redelijk",
       "deal_score": -1.83,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 1350,
+      "rank": 1348,
+      "alert_candidate": false
+    },
+    {
+      "id": "mp:m2461038333",
+      "source": "Marktplaats",
+      "title": "Volkswagen Golf 1.9 TDI 77KW Variant 2008 Grijs",
+      "description": "Volkswagen golf variant 1.9 Tdi bouwjaar 2008 airco rijd en schakelt goed geen apk meer",
+      "make": "Volkswagen",
+      "model": "Golf",
+      "year": 2008,
+      "mileage": 331055,
+      "price": 1050.0,
+      "price_kind": "MIN_BID",
+      "fuel": "Diesel",
+      "transmission": "Handgeschakeld",
+      "city": "Eindhoven",
+      "postcode": "",
+      "url": "https://www.marktplaats.nl/v/auto-s/volkswagen/m2461038333-volkswagen-golf-1-9-tdi-77kw-variant-2008-grijs",
+      "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b6500d17-a6e7-4098-9e59-574c4ea50b52?rule=ecg_mp_eps$_83.jpg",
+      "image_urls": [
+        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b6500d17-a6e7-4098-9e59-574c4ea50b52?rule=ecg_mp_eps$_83.jpg",
+        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/28f0b851-3771-46c3-8558-b676b612d0a1?rule=ecg_mp_eps$_83.jpg"
+      ],
+      "damage": true,
+      "high_risk": false,
+      "price_unverified": false,
+      "price_warning": "",
+      "damage_note": "Schade/gebrek genoemd; reparatiekosten eerst bepalen",
+      "seller_name": "",
+      "is_bid": true,
+      "comparables": 11,
+      "comparable_asking_prices": [
+        650.0,
+        750.0,
+        950.0,
+        950.0,
+        995.0
+      ],
+      "resale_low": 749.25,
+      "resale_high": 879.12,
+      "profit_low": -725.75,
+      "profit_high": -595.88,
+      "profit_note": "Vraagprijsmediaan 11 vergelijkbare auto's, 75–88% als voorzichtig scenario; geen gerealiseerde verkoopprijzen. Reparatie €250 en overige kosten €175 zijn aannames.",
+      "estimated_repair": 250,
+      "estimated_other_costs": 175,
+      "total_investment": 1475.0,
+      "pricing_confidence": "redelijk",
+      "deal_score": -1.97,
+      "deal_label": "Geen positieve onderbouwde marge",
+      "rank": 1349,
       "alert_candidate": false
     },
     {
@@ -17881,7 +17834,7 @@
       "pricing_confidence": "redelijk",
       "deal_score": -2.06,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 1351,
+      "rank": 1350,
       "alert_candidate": false
     },
     {
@@ -17925,7 +17878,7 @@
       "pricing_confidence": "geen",
       "deal_score": -2.57,
       "deal_label": "Niet voldoende vergelijkingsgegevens",
-      "rank": 1355,
+      "rank": 1354,
       "alert_candidate": false
     },
     {
@@ -17975,7 +17928,7 @@
       "pricing_confidence": "redelijk",
       "deal_score": -2.94,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 1357,
+      "rank": 1356,
       "alert_candidate": false
     },
     {
@@ -18006,7 +17959,7 @@
       "damage_note": "Schade/gebrek genoemd; reparatiekosten eerst bepalen",
       "seller_name": "",
       "is_bid": false,
-      "comparables": 23,
+      "comparables": 22,
       "comparable_asking_prices": [
         650.0,
         750.0,
@@ -18018,14 +17971,14 @@
       "resale_high": 879.12,
       "profit_low": -874.75,
       "profit_high": -744.88,
-      "profit_note": "Vraagprijsmediaan 23 vergelijkbare auto's, 75–88% als voorzichtig scenario; geen gerealiseerde verkoopprijzen. Reparatie €250 en overige kosten €175 zijn aannames.",
+      "profit_note": "Vraagprijsmediaan 22 vergelijkbare auto's, 75–88% als voorzichtig scenario; geen gerealiseerde verkoopprijzen. Reparatie €250 en overige kosten €175 zijn aannames.",
       "estimated_repair": 250,
       "estimated_other_costs": 175,
       "total_investment": 1624.0,
       "pricing_confidence": "redelijk",
       "deal_score": -2.97,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 1358,
+      "rank": 1357,
       "alert_candidate": false
     },
     {
@@ -18074,6 +18027,56 @@
       "total_investment": 1625.0,
       "pricing_confidence": "redelijk",
       "deal_score": -2.97,
+      "deal_label": "Geen positieve onderbouwde marge",
+      "rank": 1358,
+      "alert_candidate": false
+    },
+    {
+      "id": "mp:m2471635771",
+      "source": "Marktplaats",
+      "title": "Opel Corsa 1.4 2007 Blauw",
+      "description": "Opel corsa 1.4 Bouwjaar: 2007 kilometerstand: 210.xxx km handgeschakelde versnellingsbak voorzien van vierseizoenenbanden lak laat op enkele plekken los bij de dakstijlen",
+      "make": "Opel",
+      "model": "Corsa",
+      "year": 2007,
+      "mileage": 209986,
+      "price": 1750.0,
+      "price_kind": "MIN_BID",
+      "fuel": "Benzine",
+      "transmission": "Handgeschakeld",
+      "city": "Soesterberg",
+      "postcode": "",
+      "url": "https://www.marktplaats.nl/v/auto-s/opel/m2471635771-opel-corsa-1-4-2007-blauw",
+      "image_url": "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/017d867c-fecc-4b27-be39-b3e446b6c745?rule=ecg_mp_eps$_83.jpg",
+      "image_urls": [
+        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/017d867c-fecc-4b27-be39-b3e446b6c745?rule=ecg_mp_eps$_83.jpg",
+        "https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b3f64aed-6e60-45e3-ad7a-727e5ccc1316?rule=ecg_mp_eps$_83.jpg"
+      ],
+      "damage": true,
+      "high_risk": false,
+      "price_unverified": false,
+      "price_warning": "",
+      "damage_note": "Schade/gebrek genoemd; reparatiekosten eerst bepalen",
+      "seller_name": "",
+      "is_bid": true,
+      "comparables": 21,
+      "comparable_asking_prices": [
+        499.0,
+        650.0,
+        717.0,
+        850.0,
+        899.0
+      ],
+      "resale_low": 742.5,
+      "resale_high": 871.2,
+      "profit_low": -1432.5,
+      "profit_high": -1303.8,
+      "profit_note": "Vraagprijsmediaan 21 vergelijkbare auto's, 75–88% als voorzichtig scenario; geen gerealiseerde verkoopprijzen. Reparatie €250 en overige kosten €175 zijn aannames.",
+      "estimated_repair": 250,
+      "estimated_other_costs": 175,
+      "total_investment": 2175.0,
+      "pricing_confidence": "redelijk",
+      "deal_score": -4.67,
       "deal_label": "Geen positieve onderbouwde marge",
       "rank": 1359,
       "alert_candidate": false
@@ -18246,20 +18249,20 @@
         750.0,
         799.0,
         799.0,
-        895.0
+        800.0
       ],
-      "resale_low": 749.25,
-      "resale_high": 879.12,
-      "profit_low": -225.75,
-      "profit_high": -95.88,
+      "resale_low": 747.75,
+      "resale_high": 877.36,
+      "profit_low": -227.25,
+      "profit_high": -97.64,
       "profit_note": "Vraagprijsmediaan 15 vergelijkbare auto's, 75–88% als voorzichtig scenario; geen gerealiseerde verkoopprijzen. Reparatie €250 en overige kosten €175 zijn aannames.",
       "estimated_repair": 250,
       "estimated_other_costs": 175,
       "total_investment": 975.0,
       "pricing_confidence": "redelijk",
-      "deal_score": -35.64,
+      "deal_score": -35.65,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 1374,
+      "rank": 1373,
       "alert_candidate": false
     },
     {
@@ -18309,7 +18312,7 @@
       "pricing_confidence": "beperkt",
       "deal_score": -35.93,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 1375,
+      "rank": 1374,
       "alert_candidate": false
     },
     {
@@ -18359,7 +18362,7 @@
       "pricing_confidence": "redelijk",
       "deal_score": -38.15,
       "deal_label": "Geen positieve onderbouwde marge",
-      "rank": 1395,
+      "rank": 1394,
       "alert_candidate": false
     },
     {
